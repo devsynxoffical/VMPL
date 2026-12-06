@@ -6,15 +6,23 @@ import { CtaButton } from "@/components/services/CtaButton";
 import { services } from "@/services";
 import { jsonLd, servicesHubStructuredData } from "@/lib/structured-data";
 
-const title = "Growth Marketing Services: Leads, Funnels & Ads | VMPL";
+const title = "Growth Marketing Services | Vaishali Media Productions";
 const description =
-  "Lead generation, sales funnels, Meta ads management and ad creative from one connected team. Explore the services behind the Vaishali Media ecosystem.";
+  "Lead generation, sales funnels, Facebook and Instagram ads management and ad creative from one connected team. Explore every Vaishali Media service.";
 
 export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: "/services/" },
-  openGraph: { type: "website", url: "/services/", title, description, images: [{ url: "/hero.png" }] },
+  openGraph: {
+    type: "website",
+    url: "/services/",
+    siteName: "Vaishali Media Productions LLC",
+    title,
+    description,
+    images: [{ url: "/hero.png" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/hero.png"] },
 };
 
 export default function ServicesPage() {

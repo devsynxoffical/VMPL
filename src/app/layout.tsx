@@ -11,9 +11,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 const SITE_URL = "https://www.vaishalimediaproductionsllc.com";
-const SITE_TITLE = "Vaishali Media Productions | Leads, Funnels, Ads & Creative";
+const SITE_TITLE = "Vaishali Media Productions | Growth Marketing Agency";
 const SITE_DESCRIPTION =
-  "Vaishali Media Productions builds growth systems for ambitious businesses: lead generation, sales funnels, Meta ads management and creative that converts.";
+  "Growth marketing agency for ambitious businesses: lead generation, sales funnels, Facebook and Instagram ads and ad creative, run as one connected system.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

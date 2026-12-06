@@ -37,9 +37,9 @@ export const services: Service[] = [
     platform: "Contractor Leads",
     logo: "/projects-logo/contractorleads.webp",
     image: "/projects/contractorleads.webp",
-    metaTitle: "Lead Generation for Contractors & Home Services | VMPL",
+    metaTitle: "Contractor Lead Generation Services | Vaishali Media",
     metaDescription:
-      "Verified, scored and outreach-ready leads for contractors and home-service businesses, so your team spends its time on conversations instead of cold lists.",
+      "Contractor lead generation that delivers verified, scored, outreach-ready leads for home-service businesses. No recycled lists. Talk to Contractor Leads.",
     eyebrow: "Lead Generation",
     h1: "Lead Generation For Contractors And Home-Service Businesses",
     intro: [
@@ -137,9 +137,9 @@ export const services: Service[] = [
     platform: "Million Dollar Funnels",
     logo: "/projects-logo/milliondollarfunnel.webp",
     image: "/projects/milliondollarfunnel.webp",
-    metaTitle: "High-Ticket Sales Funnels, CRM & Automation | VMPL",
+    metaTitle: "Sales Funnel & CRM Automation Services | Vaishali Media",
     metaDescription:
-      "Sales funnels, CRM and automated follow-up that turn ad clicks and leads into booked calls and paying clients. Built by Million Dollar Funnels, part of VMPL.",
+      "High-ticket sales funnels, CRM pipelines and automated email and SMS follow-up that turn clicks and leads into booked calls. Built by Million Dollar Funnels.",
     eyebrow: "Sales Funnels",
     h1: "Sales Funnels That Turn Attention Into Booked Calls",
     intro: [
@@ -237,9 +237,9 @@ export const services: Service[] = [
     platform: "Scale With Ads™",
     logo: "/projects-logo/scalewithads.webp",
     image: "/projects/scalewithads.webp",
-    metaTitle: "Meta Ads Management Agency (Facebook & Instagram) | VMPL",
+    metaTitle: "Facebook & Instagram Ads Management | Vaishali Media",
     metaDescription:
-      "Done-for-you Facebook and Instagram ads management from a team that has spent $50M+ on Meta ads. Strategy, creative testing and media buying in one place.",
+      "Done-for-you Facebook and Instagram (Meta) ads management from a team that has spent $50M+ on Meta ads. Strategy, creative testing and scaling in one place.",
     eyebrow: "Meta Ads Management",
     h1: "Done-For-You Meta Ads Management For Facebook And Instagram",
     intro: [
@@ -337,9 +337,9 @@ export const services: Service[] = [
     platform: "Million Dollar Media",
     logo: "/projects-logo/milliondollarmedia.webp",
     image: "/projects/milliondollarmedia.webp",
-    metaTitle: "Ad Creative & AI Video Production for Paid Social | VMPL",
+    metaTitle: "Ad Creative & Video Ad Production | Vaishali Media",
     metaDescription:
-      "Scroll-stopping video ads and ad creatives for Facebook, Instagram and paid social, with fast turnaround. Produced by Million Dollar Media, part of VMPL.",
+      "Scroll-stopping video ads, AI-powered video and static ad creative for Facebook, Instagram and Reels, with fast turnaround. Produced by Million Dollar Media.",
     eyebrow: "Ad Creative",
     h1: "Ad Creative And Video That Stops The Scroll",
     intro: [
