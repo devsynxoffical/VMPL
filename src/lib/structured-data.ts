@@ -1,66 +1,144 @@
 import { faq, growthBrands, site } from "@/content";
+import type { Service } from "@/services";
 
 export const SITE_URL = "https://www.vaishalimediaproductionsllc.com";
+const ORG_ID = `${SITE_URL}/#organization`;
+const WEBSITE_ID = `${SITE_URL}/#website`;
 
-/** Schema.org JSON-LD built only from facts already published on the site. */
-export function buildStructuredData() {
-  const orgId = `${SITE_URL}/#organization`;
+/** Serialize JSON-LD safely for a <script> tag. */
+export const jsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
+
+const organization = {
+  "@type": "Organization",
+  "@id": ORG_ID,
+  name: site.name,
+  alternateName: ["Vaishali Media", site.shortName],
+  url: `${SITE_URL}/`,
+  logo: `${SITE_URL}/logos/vmpl-logo.png`,
+  image: `${SITE_URL}/hero.png`,
+  email: site.email,
+  slogan: site.tagline,
+  foundingDate: "2019",
+  founder: {
+    "@type": "Person",
+    name: "Vaishali Kapoor",
+    // These profiles are the founder's personal pages, not company pages.
+    sameAs: Object.values(site.socials),
+  },
+  knowsAbout: [
+    "Lead generation",
+    "Sales funnels",
+    "Meta ads management",
+    "Paid advertising",
+    "Ad creative production",
+    "Growth marketing",
+  ],
+  subOrganization: growthBrands.map((b) => ({
+    "@type": "Organization",
+    name: b.name,
+    url: b.href,
+  })),
+  contactPoint: { "@type": "ContactPoint", contactType: "sales", email: site.email },
+};
+
+const website = {
+  "@type": "WebSite",
+  "@id": WEBSITE_ID,
+  url: `${SITE_URL}/`,
+  name: site.name,
+  publisher: { "@id": ORG_ID },
+  inLanguage: "en",
+};
+
+const faqPage = (id: string, items: readonly { question: string; answer: string }[]) => ({
+  "@type": "FAQPage",
+  "@id": id,
+  mainEntity: items.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: { "@type": "Answer", text: item.answer },
+  })),
+});
+
+const breadcrumbs = (trail: { name: string; path: string }[]) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: trail.map((t, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: t.name,
+    item: `${SITE_URL}${t.path}`,
+  })),
+});
+
+export function homeStructuredData() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [organization, website, faqPage(`${SITE_URL}/#faq`, faq.items)],
+  };
+}
+
+export function servicesHubStructuredData(list: Service[]) {
+  const url = `${SITE_URL}/services/`;
   return {
     "@context": "https://schema.org",
     "@graph": [
+      organization,
       {
-        "@type": "Organization",
-        "@id": orgId,
-        name: site.name,
-        alternateName: ["Vaishali Media", site.shortName],
-        url: `${SITE_URL}/`,
-        logo: `${SITE_URL}/logos/vmpl-logo.png`,
-        image: `${SITE_URL}/hero.png`,
-        email: site.email,
-        slogan: site.tagline,
-        foundingDate: "2019",
-        founder: {
-          "@type": "Person",
-          name: "Vaishali Kapoor",
-          // These profiles are the founder's personal pages, not company pages.
-          sameAs: Object.values(site.socials),
-        },
-        knowsAbout: [
-          "Lead generation",
-          "Sales funnels",
-          "Meta ads management",
-          "Paid advertising",
-          "Ad creative production",
-          "Growth marketing",
-        ],
-        subOrganization: growthBrands.map((b) => ({
-          "@type": "Organization",
-          name: b.name,
-          url: b.href,
-        })),
-        contactPoint: {
-          "@type": "ContactPoint",
-          contactType: "sales",
-          email: site.email,
+        "@type": "CollectionPage",
+        "@id": url,
+        url,
+        name: "Growth Marketing Services",
+        isPartOf: { "@id": WEBSITE_ID },
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: list.map((s, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: `${SITE_URL}/services/${s.slug}/`,
+            name: s.name,
+          })),
         },
       },
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Services", path: "/services/" },
+      ]),
+    ],
+  };
+}
+
+export function serviceStructuredData(s: Service) {
+  const url = `${SITE_URL}/services/${s.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
       {
-        "@type": "WebSite",
-        "@id": `${SITE_URL}/#website`,
-        url: `${SITE_URL}/`,
-        name: site.name,
-        publisher: { "@id": orgId },
+        "@type": "WebPage",
+        "@id": url,
+        url,
+        name: s.metaTitle,
+        description: s.metaDescription,
+        isPartOf: { "@id": WEBSITE_ID },
+        about: { "@id": `${url}#service` },
         inLanguage: "en",
       },
       {
-        "@type": "FAQPage",
-        "@id": `${SITE_URL}/#faq`,
-        mainEntity: faq.items.map((item) => ({
-          "@type": "Question",
-          name: item.question,
-          acceptedAnswer: { "@type": "Answer", text: item.answer },
-        })),
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: s.name,
+        serviceType: s.name,
+        description: s.metaDescription,
+        url,
+        provider: { "@id": ORG_ID },
+        brand: { "@type": "Brand", name: s.brand, url: s.brandHref },
       },
+      faqPage(`${url}#faq`, s.faqs),
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Services", path: "/services/" },
+        { name: s.name, path: `/services/${s.slug}/` },
+      ]),
     ],
   };
 }

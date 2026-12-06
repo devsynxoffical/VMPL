@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { solutions } from "@/content";
+import { services } from "@/services";
 import { RevealOnScroll } from "@/components/SmoothScroll";
 
 export function Solutions() {
@@ -77,6 +79,28 @@ export function Solutions() {
             </RevealOnScroll>
           ))}
         </div>
+
+        <nav
+          aria-label="Our services"
+          className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] font-semibold"
+        >
+          <span className="text-foreground/45">Learn more:</span>
+          {services.map((s) => (
+            <Link
+              key={s.slug}
+              href={`/services/${s.slug}/`}
+              className="focus-ring text-foreground/70 underline-offset-4 transition-colors hover:text-accent hover:underline"
+            >
+              {s.name}
+            </Link>
+          ))}
+          <Link
+            href="/services/"
+            className="focus-ring text-accent underline-offset-4 hover:underline"
+          >
+            All services →
+          </Link>
+        </nav>
       </div>
     </section>
   );
