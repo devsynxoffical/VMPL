@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+import { buildStructuredData } from "@/lib/structured-data";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -11,9 +12,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 const SITE_URL = "https://www.vaishalimediaproductionsllc.com";
-const SITE_TITLE = "Vaishali Media Productions LLC | Growth Systems";
+const SITE_TITLE = "Vaishali Media Productions | Leads, Funnels, Ads & Creative";
 const SITE_DESCRIPTION =
-  "We build what businesses need to grow. Leads, funnels, advertising, creative, and growth systems.";
+  "Vaishali Media Productions builds growth systems for ambitious businesses: lead generation, sales funnels, Meta ads management and creative that converts.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -72,6 +73,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             alt=""
           />
         </noscript>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(buildStructuredData()).replace(/</g, "\\u003c"),
+          }}
+        />
       </head>
       <body
         className="min-h-full bg-background font-sans text-foreground"
