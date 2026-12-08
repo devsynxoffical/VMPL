@@ -1,0 +1,88 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ServiceChrome } from "@/components/services/ServiceChrome";
+import { CtaButton } from "@/components/services/CtaButton";
+import { countries } from "@/locations";
+import { jsonLd, locationsHubStructuredData } from "@/lib/structured-data";
+
+const title = "Locations: USA, UK, Canada & Australia | Vaishali Media";
+const description =
+  "Vaishali Media works with businesses in the USA, UK, Canada, Australia, Germany and the UAE, adapting ads, funnels and creative to each market's rules.";
+
+export const metadata: Metadata = {
+  title,
+  description,
+  alternates: { canonical: "/locations/" },
+  openGraph: {
+    type: "website",
+    url: "/locations/",
+    siteName: "Vaishali Media Productions LLC",
+    title,
+    description,
+    images: [{ url: "/hero.png" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/hero.png"] },
+};
+
+export default function LocationsPage() {
+  return (
+    <ServiceChrome>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLd(locationsHubStructuredData(countries)) }}
+      />
+      <section className="px-4 pb-20 pt-10 lg:px-6">
+        <div className="mx-auto max-w-6xl">
+          <nav aria-label="Breadcrumb" className="text-xs text-muted">
+            <ol className="flex items-center gap-1.5">
+              <li><Link href="/" className="focus-ring hover:text-accent">Home</Link></li>
+              <li aria-hidden>/</li>
+              <li aria-current="page" className="text-foreground/80">Locations</li>
+            </ol>
+          </nav>
+          <div className="mt-8 max-w-3xl">
+            <span className="section-label">Locations</span>
+            <h1 className="text-display mt-5 text-[clamp(2rem,4.6vw,3.6rem)] font-extrabold leading-[1.04] tracking-tight">
+              Growth Marketing For Businesses Worldwide
+            </h1>
+            <p className="mt-5 text-[16px] leading-relaxed text-muted">
+              The United States is our home market, and every service is delivered remotely, so we also work with
+              businesses abroad. Each market has its own currency, language and marketing laws, so we don&apos;t copy
+              US campaigns across borders. Choose your country to see how we adapt ads, funnels and creative there.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {countries.map((c) => (
+              <Link
+                key={c.slug}
+                href={`/locations/${c.slug}/`}
+                hrefLang={c.lang}
+                className="focus-ring group flex flex-col rounded-[1.5rem] border border-foreground/[0.06] bg-white p-7 shadow-[0_10px_32px_rgba(123,34,141,0.06)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(230,43,118,0.14)]"
+              >
+                {c.primary && (
+                  <span className="mb-3 self-start rounded-full bg-[#f6f0f8] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-accent">
+                    Primary market
+                  </span>
+                )}
+                <h2 className="text-display text-2xl font-extrabold tracking-tight">{c.name}</h2>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted" lang={c.lang}>{c.metaDescription}</p>
+                <p className="mt-4 text-xs text-foreground/50">
+                  {c.regions.flatMap((r) => r.cities).slice(0, 4).map((ct) => ct.name).join(" · ")}
+                </p>
+                <span className="mt-5 text-sm font-bold text-foreground/60 group-hover:text-accent">
+                  View {c.name} <span aria-hidden>→</span>
+                </span>
+              </Link>
+            ))}
+          </div>
+
+          <div className="mt-14 flex flex-col items-center gap-4 text-center">
+            <p className="text-muted">Don&apos;t see your country? We may still be a fit.</p>
+            <CtaButton platform="Full VMPL Ecosystem" label="Find My Solution" />
+          </div>
+        </div>
+      </section>
+    </ServiceChrome>
+  );
+}

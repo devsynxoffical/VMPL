@@ -7,6 +7,7 @@ import { BrandLogo } from "@/components/BrandLogo";
 import { CtaButton } from "@/components/services/CtaButton";
 import { services } from "@/services";
 import { site } from "@/content";
+import { countries } from "@/locations";
 
 export function ServiceChrome({ children }: { children: React.ReactNode }) {
   return (
@@ -26,6 +27,9 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
                 {s.name}
               </Link>
             ))}
+            <Link href="/locations/" className="focus-ring text-foreground/70 transition-colors hover:text-accent">
+              Locations
+            </Link>
           </nav>
           <CtaButton label="Get Started" />
         </div>
@@ -34,7 +38,7 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
       <main>{children}</main>
 
       <footer className="border-t border-foreground/[0.06] bg-white/60">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-sm sm:grid-cols-3 lg:px-6">
+        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-sm sm:grid-cols-2 lg:grid-cols-4 lg:px-6">
           <div>
             <BrandLogo className="!w-[120px]" />
             <p className="mt-3 max-w-[30ch] text-muted">{site.tagline}</p>
@@ -54,6 +58,18 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
                   All services
                 </Link>
               </li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-bold">Locations</p>
+            <ul className="mt-3 space-y-2">
+              {countries.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/locations/${c.slug}/`} className="focus-ring text-muted hover:text-accent">
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
           <div>

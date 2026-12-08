@@ -100,6 +100,12 @@ export function Solutions() {
           >
             All services →
           </Link>
+          <Link
+            href="/locations/"
+            className="focus-ring text-accent underline-offset-4 hover:underline"
+          >
+            Locations →
+          </Link>
         </nav>
       </div>
     </section>

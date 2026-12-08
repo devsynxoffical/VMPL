@@ -142,3 +142,77 @@ export function serviceStructuredData(s: Service) {
     ],
   };
 }
+
+export function locationsHubStructuredData(list: { slug: string; name: string }[]) {
+  const url = `${SITE_URL}/locations/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "CollectionPage",
+        "@id": url,
+        url,
+        name: "Locations",
+        isPartOf: { "@id": WEBSITE_ID },
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: list.map((c, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            url: `${SITE_URL}/locations/${c.slug}/`,
+            name: c.name,
+          })),
+        },
+      },
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Locations", path: "/locations/" },
+      ]),
+    ],
+  };
+}
+
+export function countryStructuredData(c: {
+  slug: string;
+  code: string;
+  name: string;
+  lang: string;
+  metaTitle: string;
+  metaDescription: string;
+  faqs: { question: string; answer: string }[];
+  ui: { breadcrumbLocations: string };
+}) {
+  const url = `${SITE_URL}/locations/${c.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "WebPage",
+        "@id": url,
+        url,
+        name: c.metaTitle,
+        description: c.metaDescription,
+        isPartOf: { "@id": WEBSITE_ID },
+        about: { "@id": `${url}#service` },
+        inLanguage: c.lang,
+      },
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: c.metaTitle.split(" | ")[0],
+        serviceType: "Growth marketing",
+        description: c.metaDescription,
+        provider: { "@id": ORG_ID },
+        areaServed: { "@type": "Country", name: c.name, identifier: c.code },
+      },
+      faqPage(`${url}#faq`, c.faqs),
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: c.ui.breadcrumbLocations, path: "/locations/" },
+        { name: c.name, path: `/locations/${c.slug}/` },
+      ]),
+    ],
+  };
+}
