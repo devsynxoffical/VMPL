@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   robots: { index: true, follow: true },
+  verification: { google: "0czkLiUEpOX3cQdWu3OMDwbGbxZ04tRSZXyhTELtUqo" },
   openGraph: {
     type: "website",
     url: SITE_URL,
