@@ -7,6 +7,7 @@ declare global {
   interface Window {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     __vmplLenis?: any;
+    gtag?: (...args: unknown[]) => void;
   }
 }
 

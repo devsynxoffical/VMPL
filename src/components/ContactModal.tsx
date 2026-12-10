@@ -118,6 +118,8 @@ export function ContactModal() {
         throw new Error("Failed to submit inquiry");
       }
 
+      // GA4 key event: a contact form lead was submitted
+      window.gtag?.("event", "generate_lead", { lead_source: "contact_form", platform, budget });
       setIsSuccess(true);
       setName("");
       setEmail("");
