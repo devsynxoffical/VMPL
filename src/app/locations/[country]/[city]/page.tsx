@@ -12,9 +12,8 @@ import { cityStructuredData, jsonLd } from "@/lib/structured-data";
 export const dynamicParams = false;
 
 /** City pages exist for the United States only (our primary market). */
-export async function generateStaticParams({ params }: { params: { country: string } }) {
-  if (params.country !== "united-states") return [];
-  return cities.map((c) => ({ city: c.slug }));
+export function generateStaticParams() {
+  return cities.map((c) => ({ country: "united-states", city: c.slug }));
 }
 
 type Props = { params: Promise<{ country: string; city: string }> };
