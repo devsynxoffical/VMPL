@@ -5,6 +5,7 @@ import { ServiceChrome } from "@/components/services/ServiceChrome";
 import { CtaButton } from "@/components/services/CtaButton";
 import { countries, getCountry } from "@/locations";
 import { getService } from "@/services";
+import { cities, getCity } from "@/cities";
 import { countryStructuredData, jsonLd } from "@/lib/structured-data";
 
 export const dynamicParams = false;
@@ -31,13 +32,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: c.lang === "de" ? "de_DE" : "en_US",
       title: c.metaTitle,
       description: c.metaDescription,
-      images: [{ url: "/hero.png" }],
+      images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Vaishali Media Productions LLC" }],
     },
     twitter: {
       card: "summary_large_image",
       title: c.metaTitle,
       description: c.metaDescription,
-      images: ["/hero.png"],
+      images: ["/og-image.jpg"],
     },
   };
 }
@@ -159,7 +160,7 @@ export default async function CountryPage({ params }: Props) {
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {r.cities.map((ct) => (
                       <li key={ct.slug} className="rounded-full bg-[#f6f0f8] px-3 py-1 text-sm text-foreground/75">
-                        {ct.publish && ct.body?.length ? (
+                        {c.slug === "united-states" && getCity(ct.slug) ? (
                           <Link href={`/locations/${c.slug}/${ct.slug}/`} className="focus-ring hover:text-accent">
                             {ct.name}
                           </Link>
@@ -172,6 +173,22 @@ export default async function CountryPage({ params }: Props) {
                 </div>
               ))}
             </div>
+            {c.slug === "united-states" && (
+              <div className="mt-10">
+                <h3 className="text-xl font-extrabold tracking-tight">City guides</h3>
+                <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+                  {cities.map((ct) => (
+                    <Link
+                      key={ct.slug}
+                      href={`/locations/united-states/${ct.slug}/`}
+                      className="focus-ring rounded-2xl border border-foreground/[0.06] bg-white px-4 py-3 text-sm font-bold transition-colors hover:border-accent/30 hover:text-accent"
+                    >
+                      {ct.city}, {ct.stateCode} →
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
             {c.proof && <p className="mt-8 max-w-[70ch] text-[15px] leading-relaxed text-muted">{c.proof}</p>}
           </div>
         </section>

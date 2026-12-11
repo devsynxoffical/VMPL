@@ -6,11 +6,11 @@
  *   (currency, laws, language, time zones, ad rules). No find-and-replace copy.
  * - Never claim a local office, local clients or local results unless the
  *   team has confirmed it. Put real local proof in `proof` once it exists.
- * - City pages: a city goes live only when `cities[].publish` is true AND it
- *   has its own `body` with real local substance (client, case study, offer).
- *   Until then the city is listed on its country page only. When the first
- *   city is ready, add src/app/locations/[country]/[city]/page.tsx that
- *   renders `publishedCities` (static export needs at least one entry).
+ * - US city pages live in src/cities.ts and render at
+ *   /locations/united-states/<city>/. Each needs genuinely local substance
+ *   (state licensing body, state marketing laws, local demand drivers).
+ *   Cities in other countries stay listed on their country page only until
+ *   there is real local content for them.
  */
 
 export type City = {

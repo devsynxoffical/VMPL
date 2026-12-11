@@ -30,6 +30,9 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
             <Link href="/locations/" className="focus-ring text-foreground/70 transition-colors hover:text-accent">
               Locations
             </Link>
+            <Link href="/resources/" className="focus-ring text-foreground/70 transition-colors hover:text-accent">
+              Resources
+            </Link>
           </nav>
           <CtaButton label="Get Started" />
         </div>
@@ -77,6 +80,12 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
             <ul className="mt-3 space-y-2">
               <li>
                 <Link href="/" className="focus-ring text-muted hover:text-accent">Home</Link>
+              </li>
+              <li>
+                <Link href="/resources/" className="focus-ring text-muted hover:text-accent">Resources</Link>
+              </li>
+              <li>
+                <Link href="/locations/" className="focus-ring text-muted hover:text-accent">All locations</Link>
               </li>
               <li>
                 <a href={`mailto:${site.email}`} className="focus-ring break-all text-muted hover:text-accent">

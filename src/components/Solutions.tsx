@@ -106,6 +106,12 @@ export function Solutions() {
           >
             Locations →
           </Link>
+          <Link
+            href="/resources/"
+            className="focus-ring text-accent underline-offset-4 hover:underline"
+          >
+            Guides →
+          </Link>
         </nav>
       </div>
     </section>

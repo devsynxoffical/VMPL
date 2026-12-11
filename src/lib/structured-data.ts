@@ -15,7 +15,7 @@ const organization = {
   alternateName: ["Vaishali Media", site.shortName],
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logos/vmpl-logo.png`,
-  image: `${SITE_URL}/hero.png`,
+  image: `${SITE_URL}/og-image.jpg`,
   email: site.email,
   slogan: site.tagline,
   foundingDate: "2019",
@@ -212,6 +212,118 @@ export function countryStructuredData(c: {
         { name: "Home", path: "/" },
         { name: c.ui.breadcrumbLocations, path: "/locations/" },
         { name: c.name, path: `/locations/${c.slug}/` },
+      ]),
+    ],
+  };
+}
+
+export function cityStructuredData(c: {
+  slug: string;
+  city: string;
+  state: string;
+  metaTitle: string;
+  metaDescription: string;
+  faqs: { question: string; answer: string }[];
+}) {
+  const url = `${SITE_URL}/locations/united-states/${c.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "WebPage",
+        "@id": url,
+        url,
+        name: c.metaTitle,
+        description: c.metaDescription,
+        isPartOf: { "@id": WEBSITE_ID },
+        about: { "@id": `${url}#service` },
+        inLanguage: "en",
+      },
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: `Growth marketing in ${c.city}`,
+        serviceType: "Growth marketing",
+        description: c.metaDescription,
+        provider: { "@id": ORG_ID },
+        areaServed: {
+          "@type": "City",
+          name: c.city,
+          containedInPlace: { "@type": "State", name: c.state },
+        },
+      },
+      faqPage(`${url}#faq`, c.faqs),
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Locations", path: "/locations/" },
+        { name: "United States", path: "/locations/united-states/" },
+        { name: c.city, path: `/locations/united-states/${c.slug}/` },
+      ]),
+    ],
+  };
+}
+
+export function resourcesHubStructuredData(list: { slug: string; title: string }[]) {
+  const url = `${SITE_URL}/resources/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "Blog",
+        "@id": url,
+        url,
+        name: "Vaishali Media Resources",
+        publisher: { "@id": ORG_ID },
+        blogPost: list.map((a) => ({
+          "@type": "BlogPosting",
+          headline: a.title,
+          url: `${SITE_URL}/resources/${a.slug}/`,
+        })),
+      },
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Resources", path: "/resources/" },
+      ]),
+    ],
+  };
+}
+
+export function articleStructuredData(a: {
+  slug: string;
+  title: string;
+  metaDescription: string;
+  datePublished: string;
+  category: string;
+  faqs: { question: string; answer: string }[];
+}) {
+  const url = `${SITE_URL}/resources/${a.slug}/`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "BlogPosting",
+        "@id": `${url}#article`,
+        mainEntityOfPage: url,
+        url,
+        headline: a.title,
+        description: a.metaDescription,
+        datePublished: a.datePublished,
+        dateModified: a.datePublished,
+        articleSection: a.category,
+        inLanguage: "en",
+        image: `${SITE_URL}/og-image.jpg`,
+        author: { "@id": ORG_ID },
+        publisher: { "@id": ORG_ID },
+        isPartOf: { "@id": WEBSITE_ID },
+      },
+      faqPage(`${url}#faq`, a.faqs),
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: "Resources", path: "/resources/" },
+        { name: a.title, path: `/resources/${a.slug}/` },
       ]),
     ],
   };

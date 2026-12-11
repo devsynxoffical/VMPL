@@ -28,13 +28,13 @@ export const metadata: Metadata = {
     siteName: "Vaishali Media Productions LLC",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: [{ url: "/hero.png" }],
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Vaishali Media Productions LLC" }],
   },
   twitter: {
     card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/hero.png"],
+    images: ["/og-image.jpg"],
   },
 };
 
