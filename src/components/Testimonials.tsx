@@ -125,16 +125,8 @@ function TestimonialVideoCard({
       }
     };
 
-    if (video.readyState >= 2) run();
-    else {
-      const onReady = () => run();
-      video.addEventListener("loadeddata", onReady, { once: true });
-      video.addEventListener("canplay", onReady, { once: true });
-      return () => {
-        video.removeEventListener("loadeddata", onReady);
-        video.removeEventListener("canplay", onReady);
-      };
-    }
+    // preload="none": play() starts the download only once the card is in view.
+    run();
   }, [inView, muted]);
 
   const togglePlay = useCallback(() => {
@@ -226,6 +218,7 @@ function TestimonialVideoCard({
         ref={videoRef}
         data-testimonial-video
         src={item.src}
+        poster={item.poster}
         className={`absolute inset-0 h-full w-full ${
           isPortrait
             ? "object-cover object-top"
@@ -236,7 +229,7 @@ function TestimonialVideoCard({
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="none"
         controls={false}
         disablePictureInPicture
         disableRemotePlayback

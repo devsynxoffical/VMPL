@@ -86,7 +86,7 @@ export default async function ArticlePage({ params }: Props) {
               </ol>
             </nav>
 
-            {a.sections.map((s) => (
+            {a.sections.map((s, i) => (
               <section key={s.heading} id={slugify(s.heading)} className="mb-10 scroll-mt-24">
                 <h2 className="text-display text-[clamp(1.4rem,2.6vw,1.9rem)] font-extrabold leading-tight tracking-tight">{s.heading}</h2>
                 {s.paragraphs.map((p) => (
@@ -96,6 +96,17 @@ export default async function ArticlePage({ params }: Props) {
                   <ul className="mt-4 list-disc space-y-2 pl-6 text-[17px] leading-[1.7] text-foreground/80 marker:text-accent">
                     {s.bullets.map((b) => <li key={b.slice(0, 32)}>{b}</li>)}
                   </ul>
+                )}
+                {i === 1 && services[0] && (
+                  <aside className="mt-8 rounded-2xl border border-accent/20 bg-accent/[0.05] p-6">
+                    <p className="font-bold">Want this set up for your business?</p>
+                    <p className="mt-2 text-[15px] text-foreground/70">
+                      {services[0].name} is what we do every day. Tell us about your business and we&apos;ll show you what we&apos;d change first.
+                    </p>
+                    <div className="mt-4">
+                      <CtaButton platform={services[0].platform} label="Book a Free Strategy Call" />
+                    </div>
+                  </aside>
                 )}
               </section>
             ))}

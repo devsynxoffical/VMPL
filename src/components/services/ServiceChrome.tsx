@@ -4,7 +4,7 @@ import Link from "next/link";
 import { ContactModalProvider } from "@/context/ContactModalContext";
 import { ContactModal } from "@/components/ContactModal";
 import { BrandLogo } from "@/components/BrandLogo";
-import { CtaButton } from "@/components/services/CtaButton";
+import { CtaButton, MobileCta } from "@/components/services/CtaButton";
 import { services } from "@/services";
 import { site } from "@/content";
 import { countries } from "@/locations";
@@ -38,7 +38,12 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
         </div>
       </header>
 
-      <main>{children}</main>
+      <main className="pb-20 md:pb-0">{children}</main>
+
+      {/* Mobile: keep one tap to the enquiry form on every page */}
+      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-foreground/[0.08] bg-background/95 px-4 py-3 backdrop-blur-md md:hidden">
+        <MobileCta />
+      </div>
 
       <footer className="border-t border-foreground/[0.06] bg-white/60">
         <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 text-sm sm:grid-cols-2 lg:grid-cols-4 lg:px-6">

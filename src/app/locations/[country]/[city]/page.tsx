@@ -72,7 +72,7 @@ export default async function CityPage({ params }: Props) {
               <p key={p.slice(0, 24)} className="mt-5 max-w-[62ch] text-[16px] leading-relaxed text-muted">{p}</p>
             ))}
             <div className="mt-8">
-              <CtaButton platform="Full VMPL Ecosystem" label="Find My Solution" />
+              <CtaButton platform="Contractor Leads" label={`Get Contractor Leads in ${c.city}`} />
             </div>
           </div>
         </div>
@@ -188,7 +188,7 @@ export default async function CityPage({ params }: Props) {
               Tell us your trade or industry, your service area and your goals. We&apos;ll tell you honestly which part of the ecosystem fits.
             </p>
             <div className="mt-7 flex justify-center">
-              <CtaButton platform="Full VMPL Ecosystem" label="Find My Solution" variant="light" />
+              <CtaButton platform="Contractor Leads" label="Book a Free Strategy Call" variant="light" />
             </div>
           </div>
         </div>

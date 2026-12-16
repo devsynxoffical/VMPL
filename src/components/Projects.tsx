@@ -43,6 +43,8 @@ function ProjectCardMedia({
         <img
           src={project.bg}
           alt=""
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.04]"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/25 to-black/85" />
@@ -61,7 +63,7 @@ function ProjectCardMedia({
               muted
               loop
               playsInline
-              preload="metadata"
+              preload="none"
               controls={false}
               disablePictureInPicture
               disableRemotePlayback
@@ -77,6 +79,8 @@ function ProjectCardMedia({
             <img
               src={project.image}
               alt=""
+              loading="lazy"
+              decoding="async"
               className="absolute inset-0 h-full w-full object-cover object-top"
             />
           )}
@@ -98,8 +102,11 @@ function playProjectVideo(video: HTMLVideoElement | null) {
     video.playbackRate = 2.2;
     video.play().catch(() => {});
   };
-  if (video.readyState >= 2) run();
-  else video.addEventListener("canplay", run, { once: true });
+  // preload="none": play() starts the download only when the card is shown.
+  run();
+  if (video.readyState < 2) {
+    video.addEventListener("canplay", () => (video.playbackRate = 2.2), { once: true });
+  }
 }
 
 function stopProjectVideo(video: HTMLVideoElement | null) {
