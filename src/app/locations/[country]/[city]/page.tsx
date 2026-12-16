@@ -91,11 +91,11 @@ export default async function CityPage({ params }: Props) {
           </div>
           <dl className="mt-6 grid gap-4 sm:grid-cols-2">
             <div className={cardClass}>
-              <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent">State</dt>
+              <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">State</dt>
               <dd className="mt-2 text-[15px] font-semibold">{c.state}</dd>
             </div>
             <div className={cardClass}>
-              <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent">Time zone</dt>
+              <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">Time zone</dt>
               <dd className="mt-2 text-[15px] font-semibold">{c.timeZone}</dd>
             </div>
           </dl>
@@ -111,10 +111,10 @@ export default async function CityPage({ params }: Props) {
               if (!svc) return null;
               return (
                 <div key={s.slug} className={`${cardClass} shadow-[0_10px_32px_rgba(123,34,141,0.05)]`}>
-                  <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent">{svc.brand}</p>
+                  <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent-hover">{svc.brand}</p>
                   <h3 className="mt-1 text-lg font-extrabold tracking-tight">{svc.name} in {c.city}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.body}</p>
-                  <Link href={`/services/${svc.slug}/`} className="focus-ring mt-3 inline-block text-sm font-bold text-accent hover:underline">
+                  <Link href={`/services/${svc.slug}/`} className="focus-ring mt-3 inline-block text-sm font-bold text-accent-hover hover:underline">
                     About {svc.name.toLowerCase()} →
                   </Link>
                 </div>
@@ -164,7 +164,7 @@ export default async function CityPage({ params }: Props) {
                 {readMore.map((a) => (
                   <li key={a.slug}>
                     <Link href={`/resources/${a.slug}/`} className={`focus-ring block h-full hover:shadow-[0_18px_44px_rgba(230,43,118,0.12)] ${cardClass}`}>
-                      <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent">{a.category}</span>
+                      <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent-hover">{a.category}</span>
                       <p className="mt-1 font-extrabold leading-snug tracking-tight">{a.title}</p>
                     </Link>
                   </li>

@@ -7,12 +7,26 @@ export const site = {
    *  Used for the floating Call and WhatsApp buttons; they stay hidden while empty. */
   phone: "",
   whatsappMessage: "Hi Vaishali Media, I'd like to talk about growing my business.",
+  /** Registered business address. Shown on /contact/ and /impressum/ and added to the
+   *  Organization schema once filled in. Leave fields empty until confirmed. */
+  address: {
+    street: "",
+    city: "",
+    region: "",
+    postalCode: "",
+    country: "US",
+  },
+  /** Public company profiles (Google Business Profile share link, company LinkedIn page, ...).
+   *  Added to the Organization schema as sameAs. Only list profiles that are live. */
+  companyProfiles: [] as string[],
   bookingLink: "#solutions",
+  /** Founder's personal profiles. Shown as links on the homepage. Not used in the
+   *  schema while they carry a different surname from the founder name on the site. */
   socials: {
     linkedin: "https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/",
     facebook: "https://www.facebook.com/vaishali.joshi.658637",
   },
-} as const;
+};
 
 /** Order matches page sections top → bottom */
 export const navItems = [
@@ -32,6 +46,8 @@ export const navSectionIds = navItems.map((n) => n.id);
 export const hero = {
   eyebrow: site.tagline,
   headline: "We Build What Businesses Need To Grow.",
+  /** Keyword line inside the H1, so the homepage names what it sells. */
+  keywordLine: "Lead Generation, Sales Funnels & Meta Ads Agency",
   subheadline: "Leads. Funnels. Advertising. Creative. Growth Systems.",
   positioning:
     "Vaishali Media Productions LLC is the company behind a growing ecosystem of brands built to help ambitious businesses solve their biggest growth challenges.",
@@ -348,6 +364,8 @@ export const capabilities = {
 } as const;
 
 export const testimonials = {
+  /** Date the testimonial videos were added to the site (used as VideoObject uploadDate). */
+  uploadDate: "2026-09-05",
   label: "Testimonials",
   heading: "From People We've Worked With",
   description:
@@ -361,6 +379,7 @@ export const testimonials = {
       metric: "$1,500/month × 3-month retainer",
       src: "/testimonials/portrait-2.mp4",
       poster: "/testimonials/posters/portrait-2.jpg",
+      duration: "PT1M56S",
       width: 720,
       height: 1280,
       label: "Edgar - Agency Owner",
@@ -372,6 +391,7 @@ export const testimonials = {
       headline: "From Zero Results to 2,000+ Online Summit Registrations",
       src: "/testimonials/landscape-1.mp4",
       poster: "/testimonials/posters/landscape-1.jpg",
+      duration: "PT3M37S",
       width: 1280,
       height: 720,
       label: "Marie Grace Berg - High-Ticket Coach",
@@ -383,6 +403,7 @@ export const testimonials = {
       headline: "Cut CPL by 50% & Getting Amazing Results for His Roofing Clients",
       src: "/testimonials/landscape-2.mp4",
       poster: "/testimonials/posters/landscape-2.jpg",
+      duration: "PT2M9S",
       width: 1280,
       height: 720,
       label: "Muhammad Ghattas - Roofing Marketing Agency",
@@ -394,6 +415,7 @@ export const testimonials = {
       headline: "From 1 Lead in 3 Months to 2 Verified MVA Leads in Under 24 Hours",
       src: "/testimonials/landscape-3.mp4",
       poster: "/testimonials/posters/landscape-3.jpg",
+      duration: "PT0M18S",
       width: 1280,
       height: 720,
       label: "Giulia - MVA Marketing Agency Founder",
@@ -406,6 +428,7 @@ export const testimonials = {
         "Winning High-Ticket Clients While Generating Incredible Results for Their Clients Too",
       src: "/testimonials/square-1.mp4",
       poster: "/testimonials/posters/square-1.jpg",
+      duration: "PT2M58S",
       width: 720,
       height: 720,
       label: "Edgar & Jeremi - Co-Founders",
@@ -417,6 +440,7 @@ export const testimonials = {
       headline: "Massive ROAS Growth Across eCommerce, Skincare, Supplements & More",
       src: "/testimonials/portrait-1.mp4",
       poster: "/testimonials/posters/portrait-1.jpg",
+      duration: "PT1M22S",
       width: 720,
       height: 1280,
       label: "Mohanded - Social Media Marketing Agency Germany",

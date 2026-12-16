@@ -281,8 +281,12 @@ export function SideNav() {
           </div>
         </nav>
 
-        <div className="overflow-hidden rounded-[18px] bg-white/70 px-1 py-1.5">
-          <div className="marquee-track items-center">
+        <div
+          className="overflow-hidden rounded-[18px] bg-white/70 px-1 py-1.5"
+          role="img"
+          aria-label="Logos of client brands we have worked with"
+        >
+          <div className="marquee-track items-center" aria-hidden>
             {[...sidebarClientLogos, ...sidebarClientLogos].map((src, i) => (
               <div
                 key={`${src}-${i}`}

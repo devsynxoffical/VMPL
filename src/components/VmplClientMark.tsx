@@ -182,6 +182,7 @@ export function VmplClientMark() {
     <div
       ref={rootRef}
       className="vmpl-client-mark"
+      role="img"
       aria-label={faq.displayText}
     >
       <div className="vmpl-client-base">

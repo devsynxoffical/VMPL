@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HtmlLang } from "@/components/HtmlLang";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ServiceChrome } from "@/components/services/ServiceChrome";
@@ -57,6 +58,7 @@ export default async function CountryPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: jsonLd(countryStructuredData(c)) }}
       />
+      <HtmlLang lang={c.lang} />
       <div lang={c.lang}>
         {/* Hero */}
         <section className="relative overflow-hidden px-4 pb-14 pt-8 lg:px-6 lg:pb-20">
@@ -100,7 +102,7 @@ export default async function CountryPage({ params }: Props) {
             <dl className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {c.facts.map((f) => (
                 <div key={f.label} className={card}>
-                  <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent">{f.label}</dt>
+                  <dt className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">{f.label}</dt>
                   <dd className="mt-2 text-[15px] font-semibold leading-snug">{f.value}</dd>
                 </div>
               ))}
@@ -122,7 +124,7 @@ export default async function CountryPage({ params }: Props) {
                     {svc && (
                       <Link
                         href={`/services/${svc.slug}/`}
-                        className="focus-ring mt-3 inline-block text-sm font-bold text-accent hover:underline"
+                        className="focus-ring mt-3 inline-block text-sm font-bold text-accent-hover hover:underline"
                       >
                         {c.ui.learnMore}: {svc.name} →
                       </Link>
@@ -202,7 +204,7 @@ export default async function CountryPage({ params }: Props) {
                 <details key={f.question} className="group p-6">
                   <summary className="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-bold">
                     <h3>{f.question}</h3>
-                    <span className="text-accent transition-transform group-open:rotate-45" aria-hidden>+</span>
+                    <span className="text-accent-hover transition-transform group-open:rotate-45" aria-hidden>+</span>
                   </summary>
                   <p className="mt-3 text-[15px] leading-relaxed text-muted">{f.answer}</p>
                 </details>

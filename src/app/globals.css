@@ -295,12 +295,18 @@ body {
   }
 }
 
+/* Text starts visible: without JavaScript, and for crawlers that never
+   scroll, content must not sit at opacity 0. The script adds
+   html.js-reveal only for real visitors, which turns the fade back on. */
 .reveal-hidden {
-  opacity: 0;
   transform: translateY(24px);
   transition:
     opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
     transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.js-reveal .reveal-hidden:not(.reveal-visible) {
+  opacity: 0;
 }
 
 .reveal-visible {
@@ -977,4 +983,37 @@ body {
   body:has([data-mobile-cta]) .floating-contact {
     bottom: 5.5rem;
   }
+}
+
+/* Body copy on About, Contact and legal pages */
+.legal-prose h2 {
+  margin-top: 2.5rem;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--foreground);
+}
+.legal-prose h3 {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+.legal-prose p,
+.legal-prose ul {
+  margin-top: 0.9rem;
+}
+.legal-prose ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.legal-prose li + li {
+  margin-top: 0.35rem;
+}
+.legal-prose a {
+  font-weight: 600;
+  color: var(--brand-purple);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }

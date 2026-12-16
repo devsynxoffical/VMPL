@@ -1,4 +1,4 @@
-import { faq, growthBrands, site } from "@/content";
+import { faq, growthBrands, site, testimonials } from "@/content";
 import type { Service } from "@/services";
 
 export const SITE_URL = "https://www.vaishalimediaproductionsllc.com";
@@ -8,23 +8,42 @@ const WEBSITE_ID = `${SITE_URL}/#website`;
 /** Serialize JSON-LD safely for a <script> tag. */
 export const jsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
 
+const hasAddress = Boolean(site.address.street && site.address.city);
+
 const organization = {
   "@type": "Organization",
   "@id": ORG_ID,
   name: site.name,
+  legalName: site.name,
   alternateName: ["Vaishali Media", site.shortName],
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}/logos/vmpl-logo.png`,
   image: `${SITE_URL}/og-image.jpg`,
   email: site.email,
+  ...(site.phone ? { telephone: `+${site.phone}` } : {}),
+  ...(hasAddress
+    ? {
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: site.address.street,
+          addressLocality: site.address.city,
+          addressRegion: site.address.region,
+          postalCode: site.address.postalCode,
+          addressCountry: site.address.country,
+        },
+      }
+    : {}),
+  ...(site.companyProfiles.length ? { sameAs: site.companyProfiles } : {}),
   slogan: site.tagline,
   foundingDate: "2019",
   founder: {
     "@type": "Person",
+    "@id": `${SITE_URL}/about/#founder`,
     name: "Vaishali Kapoor",
-    // These profiles are the founder's personal pages, not company pages.
-    sameAs: Object.values(site.socials),
+    jobTitle: "Founder",
+    url: `${SITE_URL}/about/`,
   },
+  areaServed: ["United States", "United Kingdom", "Canada", "Australia", "Germany", "United Arab Emirates"],
   knowsAbout: [
     "Lead generation",
     "Sales funnels",
@@ -38,7 +57,14 @@ const organization = {
     name: b.name,
     url: b.href,
   })),
-  contactPoint: { "@type": "ContactPoint", contactType: "sales", email: site.email },
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    email: site.email,
+    ...(site.phone ? { telephone: `+${site.phone}` } : {}),
+    url: `${SITE_URL}/contact/`,
+    availableLanguage: ["English", "German"],
+  },
 };
 
 const website = {
@@ -70,10 +96,34 @@ const breadcrumbs = (trail: { name: string; path: string }[]) => ({
   })),
 });
 
+/** Client testimonial videos on the homepage, so search engines can read what each one is about. */
+const testimonialVideos = testimonials.items.map((t) => {
+  const transcript = (t as { transcript?: string }).transcript;
+  return {
+    "@type": "VideoObject",
+    "@id": `${SITE_URL}/#video-${t.id}`,
+    name: `${t.name}, ${t.role}: ${t.headline}`,
+    description: `Client testimonial from ${t.name} (${t.role}) about working with ${site.name}: ${t.headline}.`,
+    thumbnailUrl: `${SITE_URL}${t.poster}`,
+    contentUrl: `${SITE_URL}${t.src}`,
+    uploadDate: testimonials.uploadDate,
+    duration: t.duration,
+    width: t.width,
+    height: t.height,
+    publisher: { "@id": ORG_ID },
+    ...(transcript ? { transcript } : {}),
+  };
+});
+
 export function homeStructuredData() {
   return {
     "@context": "https://schema.org",
-    "@graph": [organization, website, faqPage(`${SITE_URL}/#faq`, faq.items)],
+    "@graph": [
+      organization,
+      website,
+      faqPage(`${SITE_URL}/#faq`, faq.items),
+      ...testimonialVideos,
+    ],
   };
 }
 
@@ -324,6 +374,37 @@ export function articleStructuredData(a: {
         { name: "Home", path: "/" },
         { name: "Resources", path: "/resources/" },
         { name: a.title, path: `/resources/${a.slug}/` },
+      ]),
+    ],
+  };
+}
+
+/** About, Contact and legal pages: WebPage of the given type with breadcrumbs. */
+export function simplePageStructuredData(p: {
+  type: "AboutPage" | "ContactPage" | "WebPage";
+  path: string;
+  name: string;
+  description: string;
+  inLanguage?: string;
+}) {
+  const url = `${SITE_URL}${p.path}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": p.type,
+        "@id": url,
+        url,
+        name: p.name,
+        description: p.description,
+        isPartOf: { "@id": WEBSITE_ID },
+        about: { "@id": ORG_ID },
+        inLanguage: p.inLanguage ?? "en",
+      },
+      breadcrumbs([
+        { name: "Home", path: "/" },
+        { name: p.name, path: p.path },
       ]),
     ],
   };

@@ -7,27 +7,37 @@ import { SITE_URL } from "@/lib/structured-data";
 
 export const dynamic = "force-static";
 
+/** Date each page's content last changed. Update it when you edit a page;
+ *  a build-time date would tell Google every page changes on every deploy. */
+const UPDATED = {
+  home: "2026-12-16",
+  services: "2026-12-16",
+  locations: "2026-12-11",
+  cities: "2026-12-16",
+  legal: "2026-12-16",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  const lastModified = new Date(UPDATED.home);
   return [
     { url: `${SITE_URL}/`, lastModified, changeFrequency: "monthly", priority: 1 },
     { url: `${SITE_URL}/services/`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     ...services.map((s) => ({
       url: `${SITE_URL}/services/${s.slug}/`,
-      lastModified,
+      lastModified: new Date(UPDATED.services),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
     { url: `${SITE_URL}/locations/`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     ...countries.map((c) => ({
       url: `${SITE_URL}/locations/${c.slug}/`,
-      lastModified,
+      lastModified: new Date(UPDATED.locations),
       changeFrequency: "monthly" as const,
       priority: c.primary ? 0.8 : 0.7,
     })),
     ...cities.map((c) => ({
       url: `${SITE_URL}/locations/united-states/${c.slug}/`,
-      lastModified,
+      lastModified: new Date(UPDATED.cities),
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
@@ -38,5 +48,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),
+    { url: `${SITE_URL}/about/`, lastModified: new Date(UPDATED.legal), changeFrequency: "yearly", priority: 0.6 },
+    { url: `${SITE_URL}/contact/`, lastModified: new Date(UPDATED.legal), changeFrequency: "yearly", priority: 0.6 },
+    { url: `${SITE_URL}/privacy-policy/`, lastModified: new Date(UPDATED.legal), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${SITE_URL}/terms/`, lastModified: new Date(UPDATED.legal), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${SITE_URL}/impressum/`, lastModified: new Date(UPDATED.legal), changeFrequency: "yearly", priority: 0.2 },
   ];
 }

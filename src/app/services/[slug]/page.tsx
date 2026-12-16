@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ServiceChrome } from "@/components/services/ServiceChrome";
 import { CtaButton } from "@/components/services/CtaButton";
 import { getService, services } from "@/services";
+import { articles } from "@/articles";
 import { jsonLd, serviceStructuredData } from "@/lib/structured-data";
 
 export const dynamicParams = false;
@@ -52,6 +53,7 @@ export default async function ServicePage({
   const s = getService(slug);
   if (!s) notFound();
   const related = s.related.map(getService).filter((r) => r !== undefined);
+  const guides = articles.filter((a) => a.relatedServices.includes(s.slug));
 
   return (
     <ServiceChrome>
@@ -149,7 +151,7 @@ export default async function ServicePage({
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
             {s.included.map((item, i) => (
               <div key={item.title} className="flex gap-4 rounded-[1.35rem] border border-foreground/[0.06] bg-white p-6 shadow-[0_10px_32px_rgba(123,34,141,0.05)]">
-                <span className="text-sm font-bold tabular-nums text-accent">{String(i + 1).padStart(2, "0")}</span>
+                <span className="text-sm font-bold tabular-nums text-accent-hover">{String(i + 1).padStart(2, "0")}</span>
                 <div>
                   <h3 className="text-lg font-extrabold tracking-tight">{item.title}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{item.body}</p>
@@ -169,7 +171,7 @@ export default async function ServicePage({
           <ol className="mt-8 grid gap-4 md:grid-cols-4">
             {s.process.map((step, i) => (
               <li key={step.title} className="rounded-[1.35rem] border border-foreground/[0.06] bg-white p-6">
-                <span className="text-xs font-bold uppercase tracking-[0.14em] text-accent">Step {i + 1}</span>
+                <span className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">Step {i + 1}</span>
                 <h3 className="mt-2 text-lg font-extrabold tracking-tight">{step.title}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-muted">{step.body}</p>
               </li>
@@ -186,7 +188,7 @@ export default async function ServicePage({
             <ul className="mt-4 space-y-3">
               {s.fit.map((f) => (
                 <li key={f} className="flex gap-3 text-[15px] leading-relaxed text-muted">
-                  <span className="mt-0.5 font-bold text-accent" aria-hidden>✓</span>{f}
+                  <span className="mt-0.5 font-bold text-accent-hover" aria-hidden>✓</span>{f}
                 </li>
               ))}
             </ul>
@@ -215,7 +217,7 @@ export default async function ServicePage({
               <details key={f.question} className="group p-6">
                 <summary className="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-bold">
                   <h3>{f.question}</h3>
-                  <span className="text-accent transition-transform group-open:rotate-45" aria-hidden>+</span>
+                  <span className="text-accent-hover transition-transform group-open:rotate-45" aria-hidden>+</span>
                 </summary>
                 <p className="mt-3 text-[15px] leading-relaxed text-muted">{f.answer}</p>
               </details>
@@ -242,10 +244,31 @@ export default async function ServicePage({
                   <p className="font-extrabold tracking-tight">{r.name}</p>
                   <p className="text-sm text-muted">{r.brand}</p>
                 </div>
-                <span className="ml-auto text-accent transition-transform group-hover:translate-x-0.5" aria-hidden>→</span>
+                <span className="ml-auto text-accent-hover transition-transform group-hover:translate-x-0.5" aria-hidden>→</span>
               </Link>
             ))}
           </div>
+
+          {guides.length > 0 && (
+            <>
+              <h2 className="text-display mt-12 text-[clamp(1.4rem,2.6vw,2rem)] font-extrabold tracking-tight">
+                Guides on {s.name.toLowerCase()}
+              </h2>
+              <div className="mt-6 grid gap-4 sm:grid-cols-2">
+                {guides.map((g) => (
+                  <Link
+                    key={g.slug}
+                    href={`/resources/${g.slug}/`}
+                    className="focus-ring group rounded-[1.35rem] border border-foreground/[0.06] bg-white p-5 transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-[0_18px_44px_rgba(230,43,118,0.12)]"
+                  >
+                    <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--brand-purple)]">{g.category}</p>
+                    <p className="mt-2 font-extrabold tracking-tight">{g.title}</p>
+                    <p className="mt-2 text-sm text-muted">{g.excerpt}</p>
+                  </Link>
+                ))}
+              </div>
+            </>
+          )}
 
           <div
             className="mt-12 rounded-[1.75rem] px-6 py-12 text-center text-white sm:px-12"

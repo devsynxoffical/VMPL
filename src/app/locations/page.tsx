@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { cities } from "@/cities";
 import { ServiceChrome } from "@/components/services/ServiceChrome";
 import { CtaButton } from "@/components/services/CtaButton";
 import { countries } from "@/locations";
@@ -61,7 +62,7 @@ export default function LocationsPage() {
                 className="focus-ring group flex flex-col rounded-[1.5rem] border border-foreground/[0.06] bg-white p-7 shadow-[0_10px_32px_rgba(123,34,141,0.06)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_rgba(230,43,118,0.14)]"
               >
                 {c.primary && (
-                  <span className="mb-3 self-start rounded-full bg-[#f6f0f8] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-accent">
+                  <span className="mb-3 self-start rounded-full bg-[#f6f0f8] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-accent-hover">
                     Primary market
                   </span>
                 )}
@@ -75,6 +76,43 @@ export default function LocationsPage() {
                 </span>
               </Link>
             ))}
+          </div>
+
+          <div className="mt-16 max-w-3xl">
+            <h2 className="text-display text-2xl font-extrabold tracking-tight">How we work across countries</h2>
+            <div className="mt-4 space-y-4 text-[15px] leading-relaxed text-muted">
+              <p>
+                We work with clients remotely, so the core service is the same wherever you are: strategy calls on
+                video, and campaigns, funnels and creative managed online.
+              </p>
+              <p>
+                What changes from country to country is the detail. Ad targeting options, privacy and consent rules
+                for email and SMS, typical cost per lead and the way people search all vary by market. Each country
+                page explains what we adjust there, and our guide to{" "}
+                <Link href="/resources/sms-email-marketing-consent-by-country/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">
+                  SMS and email consent rules by country
+                </Link>{" "}
+                sets out the legal differences in one place.
+              </p>
+              <p>
+                The United States is our primary market. We also have pages for contractors and service businesses in{" "}
+                {cities.map((ct, i) => (
+                  <span key={ct.slug}>
+                    {i > 0 && (i === cities.length - 1 ? " and " : ", ")}
+                    <Link href={`/locations/united-states/${ct.slug}/`} className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">
+                      {ct.city}
+                    </Link>
+                  </span>
+                ))}
+                .
+              </p>
+              <p>
+                Whichever country you are in, the starting point is the same: a free strategy call to look at where
+                growth is stuck and which of our{" "}
+                <Link href="/services/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">services</Link>{" "}
+                would fix it first.
+              </p>
+            </div>
           </div>
 
           <div className="mt-14 flex flex-col items-center gap-4 text-center">

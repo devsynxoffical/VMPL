@@ -47,6 +47,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       suppressHydrationWarning
     >
       <head>
+        {/* Turn on fade-in animations only for real visitors. Crawlers and
+            reduced-motion users get all text visible from the first paint. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(!/bot\\b|bot\\/|crawler|spider|slurp|Google-InspectionTool|facebookexternalhit/i.test(navigator.userAgent)&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-reveal')}catch(e){}`,
+          }}
+        />
         {/* Google Analytics 4 (property 568934933) */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}

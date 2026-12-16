@@ -59,7 +59,7 @@ export function Solutions() {
                   </div>
                 </div>
 
-                <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-accent sm:text-[10px]">
+                <p className="text-[9px] font-bold uppercase tracking-[0.14em] text-accent-hover sm:text-[10px]">
                   {item.brand}
                 </p>
                 <h3 className="text-display mt-1.5 text-[0.95rem] font-extrabold leading-snug tracking-tight sm:text-[1.05rem]">
@@ -96,19 +96,19 @@ export function Solutions() {
           ))}
           <Link
             href="/services/"
-            className="focus-ring text-accent underline-offset-4 hover:underline"
+            className="focus-ring text-accent-hover underline-offset-4 hover:underline"
           >
             All services →
           </Link>
           <Link
             href="/locations/"
-            className="focus-ring text-accent underline-offset-4 hover:underline"
+            className="focus-ring text-accent-hover underline-offset-4 hover:underline"
           >
             Locations →
           </Link>
           <Link
             href="/resources/"
-            className="focus-ring text-accent underline-offset-4 hover:underline"
+            className="focus-ring text-accent-hover underline-offset-4 hover:underline"
           >
             Guides →
           </Link>

@@ -8,6 +8,7 @@ import { CtaButton, MobileCta } from "@/components/services/CtaButton";
 import { services } from "@/services";
 import { site } from "@/content";
 import { countries } from "@/locations";
+import { LegalLinks } from "@/components/LegalLinks";
 
 export function ServiceChrome({ children }: { children: React.ReactNode }) {
   return (
@@ -84,7 +85,10 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
             <p className="font-bold">Company</p>
             <ul className="mt-3 space-y-2">
               <li>
-                <Link href="/" className="focus-ring text-muted hover:text-accent">Home</Link>
+                <Link href="/about/" className="focus-ring text-muted hover:text-accent">About</Link>
+              </li>
+              <li>
+                <Link href="/contact/" className="focus-ring text-muted hover:text-accent">Contact</Link>
               </li>
               <li>
                 <Link href="/resources/" className="focus-ring text-muted hover:text-accent">Resources</Link>
@@ -100,9 +104,7 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
             </ul>
           </div>
         </div>
-        <p className="pb-8 text-center text-xs text-muted">
-          © {new Date().getFullYear()} {site.name}
-        </p>
+        <LegalLinks />
       </footer>
       <ContactModal />
     </ContactModalProvider>

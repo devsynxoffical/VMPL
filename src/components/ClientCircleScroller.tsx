@@ -27,8 +27,6 @@ export function ClientCircleScroller({ reverse = false, className = "" }: Props)
       >
         {loop.map((client, i) => {
           const isClone = i >= featuredClients.length;
-          // First strip: load eagerly; clone strip reuses browser cache
-          const eager = !isClone && i < 8;
 
           return (
             <article
@@ -45,9 +43,8 @@ export function ClientCircleScroller({ reverse = false, className = "" }: Props)
                   sizes="184px"
                   // Pre-sized webps — skip optimizer queue (was causing black cards)
                   unoptimized
-                  {...(eager && i < 4
-                    ? { priority: true as const }
-                    : { loading: (eager ? "eager" : "lazy") as "eager" | "lazy" })}
+                  // Never preload: these cards sit far below the fold.
+                  loading="lazy"
                   decoding="async"
                 />
               </div>

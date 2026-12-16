@@ -46,7 +46,7 @@ export function FaqList({ heading, faqs }: { heading: string; faqs: { question: 
             <details key={f.question} className="group p-6">
               <summary className="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-bold">
                 <h3>{f.question}</h3>
-                <span className="text-accent transition-transform group-open:rotate-45" aria-hidden>+</span>
+                <span className="text-accent-hover transition-transform group-open:rotate-45" aria-hidden>+</span>
               </summary>
               <p className="mt-3 text-[15px] leading-relaxed text-muted">{f.answer}</p>
             </details>

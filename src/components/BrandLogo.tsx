@@ -14,10 +14,10 @@ export function BrandLogo({
   if (variant === "mark") {
     return (
       <Image
-        src="/logos/vmpl-mark.png"
+        src="/logos/vmpl-mark.webp"
         alt="Vaishali Media Productions"
-        width={48}
-        height={48}
+        width={96}
+        height={86}
         className={`h-10 w-10 object-contain ${className}`}
         priority={priority}
       />
@@ -26,10 +26,10 @@ export function BrandLogo({
 
   return (
     <Image
-      src="/logos/vmpl-logo.png"
+      src="/logos/vmpl-logo.webp"
       alt="Vaishali Media Productions LLC"
-      width={160}
-      height={110}
+      width={320}
+      height={222}
       className={`h-auto w-[140px] object-contain ${className}`}
       priority={priority}
     />

@@ -62,7 +62,7 @@ export default function ServicesPage() {
               >
                 <div className="flex items-center gap-3">
                   <Image src={s.logo} alt="" width={44} height={44} priority={i === 0} className="h-11 w-11 object-contain" />
-                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent">{s.brand}</span>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent-hover">{s.brand}</span>
                   <span className="ml-auto text-xs font-bold tabular-nums text-foreground/25">
                     {String(i + 1).padStart(2, "0")}
                   </span>
@@ -91,6 +91,47 @@ export default function ServicesPage() {
               <li><strong className="text-foreground">3. Scale traffic</strong> with Meta ads management on Facebook and Instagram.</li>
               <li><strong className="text-foreground">4. Convert</strong> with sales funnels, CRM and automated follow-up that turn clicks into booked calls.</li>
             </ol>
+          </div>
+
+          <div className="mt-16 max-w-3xl">
+            <h2 className="text-display text-2xl font-extrabold tracking-tight">Which service do you need?</h2>
+            <div className="mt-4 space-y-4 text-[15px] leading-relaxed text-muted">
+              <p>
+                Start with the problem you can see in your numbers, not with the channel you have heard about.
+              </p>
+              <p>
+                <strong className="text-foreground">Not enough enquiries at all?</strong> You need a steady source of
+                prospects first. <Link href="/services/lead-generation/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">Lead generation</Link>{" "}
+                finds and qualifies people who already need what you sell, so your team spends time on conversations
+                rather than cold lists.
+              </p>
+              <p>
+                <strong className="text-foreground">Clicks and leads, but few sales?</strong> The leak is usually after
+                the click: a slow page, an unclear offer or follow-up that comes too late.{" "}
+                <Link href="/services/sales-funnels/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">Sales funnels</Link>{" "}
+                connect the landing page, CRM and automated follow-up so every lead gets a fast, consistent response.
+              </p>
+              <p>
+                <strong className="text-foreground">Ads that worked once and now cost more?</strong> That is usually a
+                targeting, budget or tracking problem.{" "}
+                <Link href="/services/meta-ads-management/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">Meta ads management</Link>{" "}
+                covers campaign structure, testing and scaling on Facebook and Instagram.
+              </p>
+              <p>
+                <strong className="text-foreground">Ads that nobody stops to watch?</strong> Creative is the biggest
+                lever in paid social.{" "}
+                <Link href="/services/ad-creative/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">Ad creative</Link>{" "}
+                produces video and image ads built around one message and one action, and keeps new versions coming so
+                results do not fade.
+              </p>
+              <p>
+                Most businesses need two or three of these working together. Our{" "}
+                <Link href="/resources/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">guides</Link>{" "}
+                explain each part in more detail, and the{" "}
+                <Link href="/locations/" className="font-semibold text-[var(--brand-purple)] underline underline-offset-4">locations</Link>{" "}
+                pages cover how we work in each country.
+              </p>
+            </div>
           </div>
 
           <div className="mt-14 flex flex-col items-center gap-4 text-center">

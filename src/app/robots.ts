@@ -6,6 +6,5 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/", disallow: ["/api/"] },
     sitemap: "https://www.vaishalimediaproductionsllc.com/sitemap.xml",
-    host: "https://www.vaishalimediaproductionsllc.com",
   };
 }

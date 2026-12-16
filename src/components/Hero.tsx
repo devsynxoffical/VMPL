@@ -353,8 +353,6 @@ export function Hero() {
               src="/vaishali-kapoor.webp"
               alt=""
               fill
-              priority
-              loading="eager"
               className="object-contain object-[center_top] blur-2xl"
               sizes="780px"
               unoptimized
@@ -462,6 +460,11 @@ export function Hero() {
           <div className="w-full max-w-[min(100%,36rem)] text-center">
             <div ref={headlineRef} className="will-change-transform">
               <h1 className="text-display text-[clamp(2rem,7.5vw,4.25rem)] font-extrabold leading-[0.98] tracking-[-0.045em] text-white drop-shadow-[0_2px_18px_rgba(0,0,0,0.35)]">
+                <span className="mb-3 block">
+                  <span className="inline-block rounded-full bg-black/45 px-3.5 py-1.5 text-[clamp(0.62rem,2.3vw,0.8rem)] font-bold uppercase leading-snug tracking-[0.12em] text-white backdrop-blur-sm">
+                    {hero.keywordLine}
+                  </span>
+                </span>
                 {hero.headlineLines.map((line) => (
                   <span key={line} className="block">
                     {line}

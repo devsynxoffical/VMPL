@@ -76,7 +76,7 @@ export default async function ArticlePage({ params }: Props) {
         <div className="px-4 lg:px-6">
           <div className="mx-auto max-w-3xl">
             <nav aria-label="On this page" className={`${cardClass} mb-10`}>
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent">On this page</p>
+              <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">On this page</p>
               <ol className="mt-3 list-decimal space-y-1.5 pl-5 text-[15px]">
                 {a.sections.map((s) => (
                   <li key={s.heading}>
@@ -113,7 +113,7 @@ export default async function ArticlePage({ params }: Props) {
 
             {(services.length > 0 || locations.length > 0) && (
               <aside className={`${cardClass} mb-4`}>
-                <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent">Related</p>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-accent-hover">Related</p>
                 <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-semibold">
                   {services.map((s) => (
                     <li key={s.slug}><Link href={`/services/${s.slug}/`} className="focus-ring hover:text-accent">{s.name} →</Link></li>
@@ -137,7 +137,7 @@ export default async function ArticlePage({ params }: Props) {
             {more.map((m) => (
               <li key={m.slug}>
                 <Link href={`/resources/${m.slug}/`} className={`focus-ring block h-full hover:shadow-[0_18px_44px_rgba(230,43,118,0.12)] ${cardClass}`}>
-                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent">{m.category}</span>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.14em] text-accent-hover">{m.category}</span>
                   <p className="mt-1 font-extrabold leading-snug tracking-tight">{m.title}</p>
                 </Link>
               </li>
