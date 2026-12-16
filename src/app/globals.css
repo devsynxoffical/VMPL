@@ -971,3 +971,10 @@ body {
 }
 
 
+
+/* Floating contact buttons sit above the mobile "Book a call" bar on inner pages */
+@media (max-width: 767px) {
+  body:has([data-mobile-cta]) .floating-contact {
+    bottom: 5.5rem;
+  }
+}

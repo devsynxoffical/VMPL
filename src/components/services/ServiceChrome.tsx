@@ -41,7 +41,7 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
       <main className="pb-20 md:pb-0">{children}</main>
 
       {/* Mobile: keep one tap to the enquiry form on every page */}
-      <div className="fixed inset-x-0 bottom-0 z-50 border-t border-foreground/[0.08] bg-background/95 px-4 py-3 backdrop-blur-md md:hidden">
+      <div data-mobile-cta className="fixed inset-x-0 bottom-0 z-50 border-t border-foreground/[0.08] bg-background/95 px-4 py-3 backdrop-blur-md md:hidden">
         <MobileCta />
       </div>
 

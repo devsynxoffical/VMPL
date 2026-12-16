@@ -3,6 +3,10 @@ export const site = {
   shortName: "VMPL",
   tagline: "Growth Systems. That's Vaishali Media.",
   email: "info@vaishalimediaproductionsllc.com",
+  /** Phone in international format, digits only with country code (e.g. "15551234567").
+   *  Used for the floating Call and WhatsApp buttons; they stay hidden while empty. */
+  phone: "",
+  whatsappMessage: "Hi Vaishali Media, I'd like to talk about growing my business.",
   bookingLink: "#solutions",
   socials: {
     linkedin: "https://www.linkedin.com/in/vaishali-joshi-milliondollarmedia/",
