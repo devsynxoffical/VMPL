@@ -1,4 +1,5 @@
 import { faq, growthBrands, site, testimonials } from "@/content";
+import { testimonialTranscripts } from "@/testimonial-transcripts";
 import type { Service } from "@/services";
 
 export const SITE_URL = "https://www.vaishalimediaproductionsllc.com";
@@ -98,7 +99,7 @@ const breadcrumbs = (trail: { name: string; path: string }[]) => ({
 
 /** Client testimonial videos on the homepage, so search engines can read what each one is about. */
 const testimonialVideos = testimonials.items.map((t) => {
-  const transcript = (t as { transcript?: string }).transcript;
+  const transcript = testimonialTranscripts[t.id];
   return {
     "@type": "VideoObject",
     "@id": `${SITE_URL}/#video-${t.id}`,

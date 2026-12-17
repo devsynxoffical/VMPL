@@ -1,5 +1,6 @@
 "use client";
 
+import { testimonialTranscripts } from "@/testimonial-transcripts";
 import {
   useCallback,
   useEffect,
@@ -474,6 +475,29 @@ export function Testimonials() {
             }
           />
         </div>
+
+        {/* Text versions of the videos, so search engines and people who
+            cannot play video can read what clients said. */}
+        <details className="group mx-auto mt-8 max-w-5xl rounded-[1.25rem] border border-foreground/[0.08] bg-white/70 p-5 lg:p-6">
+          <summary className="focus-ring flex cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-bold">
+            Read the video transcripts
+            <span className="text-accent transition-transform group-open:rotate-45" aria-hidden>
+              +
+            </span>
+          </summary>
+          <div className="mt-4 space-y-6">
+            {testimonials.items.map((item) => (
+              <div key={item.id}>
+                <h3 className="text-[15px] font-bold">
+                  {item.name}, {item.role}: {item.headline}
+                </h3>
+                <p className="mt-2 text-[14px] leading-relaxed text-muted">
+                  {testimonialTranscripts[item.id]}
+                </p>
+              </div>
+            ))}
+          </div>
+        </details>
       </div>
     </section>
   );
