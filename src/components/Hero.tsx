@@ -62,13 +62,9 @@ export function Hero() {
         bottomRightRef.current,
       ].filter(Boolean);
 
-      // Phase 1: only VAISHALI. Portrait + chrome stay fully hidden.
-      gsap.set(portraitRef.current, {
-        opacity: 0,
-        y: 20,
-        scale: 0.98,
-        visibility: "hidden",
-      });
+      // Phase 1: VAISHALI and the portrait. The portrait is the largest element
+      // on screen, so it is painted straight from the HTML (not faded in by
+      // JavaScript); hiding it until the script runs delayed LCP to ~8 s.
       gsap.set(portraitBlurRef.current, { opacity: 0 });
       // Glass cards: opacity only — transforms kill backdrop-filter
       gsap.set(glassEls, { opacity: 0, visibility: "hidden", clearProps: "transform" });
@@ -97,7 +93,7 @@ export function Hero() {
       );
 
       // 2) Portrait + UI seamlessly cascades without awkward pause
-      const heroContent = [portraitRef.current, ...motionEls].filter(Boolean);
+      const heroContent = [...motionEls].filter(Boolean);
       intro.set([...heroContent, ...glassEls], { visibility: "visible" }, 0.28);
       intro.to(
         heroContent,
@@ -437,8 +433,7 @@ export function Hero() {
         {/* Portrait */}
         <div
           ref={portraitRef}
-          className="pointer-events-none absolute bottom-0 left-1/2 top-[8%] z-20 w-[min(92vw,780px)] -translate-x-1/2 opacity-0 will-change-transform sm:top-[5%] lg:top-[3%] lg:w-[min(58vw,780px)]"
-          style={{ visibility: "hidden" }}
+          className="pointer-events-none absolute bottom-0 left-1/2 top-[8%] z-20 w-[min(92vw,780px)] -translate-x-1/2 will-change-transform sm:top-[5%] lg:top-[3%] lg:w-[min(58vw,780px)]"
         >
           <div className="relative h-full w-full">
             <Image
