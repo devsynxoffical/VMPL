@@ -5,6 +5,8 @@ import { ServiceChrome } from "@/components/services/ServiceChrome";
 export const metadata: Metadata = {
   title: "Page Not Found | Vaishali Media",
   robots: { index: false, follow: true },
+  openGraph: { title: "Page Not Found | Vaishali Media" },
+  twitter: { title: "Page Not Found | Vaishali Media" },
 };
 
 const links = [

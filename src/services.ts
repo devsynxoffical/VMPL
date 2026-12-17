@@ -25,6 +25,13 @@ export type Service = {
   fit: string[];
   notFit: string[];
   faqs: { question: string; answer: string }[];
+  /** Optional in-depth sections (trade detail, buyer questions). Rendered before the FAQ. */
+  sections?: {
+    heading: string;
+    paragraphs: string[];
+    bullets?: string[];
+    links?: { href: string; label: string }[];
+  }[];
   related: string[];
 };
 
@@ -37,9 +44,9 @@ export const services: Service[] = [
     platform: "Contractor Leads",
     logo: "/projects-logo/contractorleads.webp",
     image: "/projects/contractorleads.webp",
-    metaTitle: "Contractor Lead Generation Services | Vaishali Media",
+    metaTitle: "Lead Generation for Contractors | Vaishali Media",
     metaDescription:
-      "Contractor lead generation that delivers verified, scored, outreach-ready leads for home-service businesses. No recycled lists. Talk to Contractor Leads.",
+      "Lead generation for contractors: verified, scored prospects for roofing, HVAC, remodeling and painting companies, ready for your team to contact.",
     eyebrow: "Lead Generation",
     h1: "Lead Generation For Contractors And Home-Service Businesses",
     intro: [
@@ -126,6 +133,60 @@ export const services: Service[] = [
         answer:
           "Your team makes contact. We review results with you and refine the targeting so each batch is better than the last. If you want help converting leads into booked calls, pair this with our sales funnel service.",
       },
+      {
+        question: "What is the difference between lead generation and buying leads?",
+        answer:
+          "Buying leads from a marketplace usually means paying for homeowner requests that may also go to other contractors. Lead generation builds a pipeline around your own targeting: we define your ideal customer, source prospects that match, verify the contact details and score them so your team knows who to call first.",
+      },
+    ],
+    sections: [
+      {
+        "heading": "Lead generation for roofing, HVAC, remodeling and painting contractors",
+        "paragraphs": [
+          "The right prospect looks different in every trade, so we never run one generic list. Before anything is sourced we agree four things with you: the trade and job types you want more of, the zip codes or cities you actually serve, the minimum job size that is worth your crew’s time, and who makes the buying decision.",
+          "That profile is what the sourcing, verification and scoring are built around. A remodeler who wants high-value kitchen and bath projects needs a different target from a painting company that wants steady commercial repaint work, and the scoring reflects that so your reps call the best-fit prospects first."
+        ],
+        "bullets": [
+          "Roofing: service area, residential or commercial focus, and the job sizes you want.",
+          "HVAC: install and replacement work versus service and maintenance, and your coverage area.",
+          "Remodeling: project types (kitchen, bath, additions) and the budget range that is profitable.",
+          "Painting and other trades: residential or commercial, interior or exterior, and capacity per month."
+        ],
+        "links": [
+          {
+            "href": "/locations/united-states/",
+            "label": "Where we work in the US"
+          },
+          {
+            "href": "/resources/speed-to-lead-contractors/",
+            "label": "How to follow up with contractor leads"
+          }
+        ]
+      },
+      {
+        "heading": "Exclusive vs shared contractor leads: what to check before you pay",
+        "paragraphs": [
+          "Many lead marketplaces sell the same homeowner request to several contractors. That is why shared leads often turn into a race: whoever calls first or quotes lowest usually wins, and the rest of the companies have paid for nothing.",
+          "Whoever you buy from, ask the same questions: Is each lead sold once or several times? How is contact information checked? What happens to a lead that turns out to be invalid? Can leads go straight into your CRM? And how quickly can your team respond? Even a good lead goes cold if nobody calls back quickly.",
+          "We explain how leads are sourced and allocated for your service area on the strategy call, before you commit to anything."
+        ]
+      },
+      {
+        "heading": "What happens after the leads arrive",
+        "paragraphs": [
+          "Lead generation only pays off if the follow-up is fast and consistent. If your team struggles to contact every lead, pair this service with our sales funnel and CRM work so new leads get an instant text or email, a reminder for your rep, and a follow-up sequence that runs even on busy days."
+        ],
+        "links": [
+          {
+            "href": "/services/sales-funnels/",
+            "label": "Sales funnels and CRM follow-up"
+          },
+          {
+            "href": "/services/meta-ads-management/",
+            "label": "Facebook ads for contractors"
+          }
+        ]
+      }
     ],
     related: ["sales-funnels", "meta-ads-management"],
   },
@@ -137,9 +198,9 @@ export const services: Service[] = [
     platform: "Million Dollar Funnels",
     logo: "/projects-logo/milliondollarfunnel.webp",
     image: "/projects/milliondollarfunnel.webp",
-    metaTitle: "Sales Funnel & CRM Automation Services | Vaishali Media",
+    metaTitle: "Sales Funnel Agency: Funnels, CRM & Follow-Up | Vaishali Media",
     metaDescription:
-      "High-ticket sales funnels, CRM pipelines and automated email and SMS follow-up that turn clicks and leads into booked calls. Built by Million Dollar Funnels.",
+      "Sales funnel agency for service businesses: landing pages, CRM pipelines and automated email and SMS follow-up that turn leads into booked calls.",
     eyebrow: "Sales Funnels",
     h1: "Sales Funnels That Turn Attention Into Booked Calls",
     intro: [
@@ -226,6 +287,42 @@ export const services: Service[] = [
         answer:
           "No, a funnel works with any traffic source, including referrals, organic and email. If you want paid traffic as well, our ads team at Scale With Ads runs it alongside the funnel.",
       },
+      {
+        question: "What is a sales funnel?",
+        answer:
+          "A sales funnel is the series of steps a prospect goes through from first seeing your offer to buying: the ad or post, the landing page, the form or booking, the sales conversation and the follow-up. Building it on purpose lets you measure where people drop out and fix that step.",
+      },
+    ],
+    sections: [
+      {
+        "heading": "What a sales funnel includes",
+        "paragraphs": [
+          "A sales funnel is the path from the first click to a paying customer. For a service business that usually means a focused landing page, a short form or application, an instant confirmation, a booking step, reminders before the call, and follow-up for everyone who did not book.",
+          "Most funnels leak in the gaps between those steps: a form that is too long, a confirmation that never arrives, no reminder before the call, or leads who are never contacted again. We build every step and connect it to your CRM so each lead is tracked from enquiry to sale."
+        ],
+        "links": [
+          {
+            "href": "/resources/what-is-a-high-ticket-sales-funnel/",
+            "label": "What is a high-ticket sales funnel?"
+          }
+        ]
+      },
+      {
+        "heading": "Sales funnels for contractors and construction companies",
+        "paragraphs": [
+          "Contractors rarely need a complicated funnel. They need every enquiry answered fast, a simple way to book an estimate, reminders that cut no-shows, and follow-up for quotes that have not been accepted yet. We set that up around the CRM you already use where possible."
+        ],
+        "links": [
+          {
+            "href": "/resources/speed-to-lead-contractors/",
+            "label": "Speed-to-lead playbook for contractors"
+          },
+          {
+            "href": "/services/lead-generation/",
+            "label": "Lead generation for contractors"
+          }
+        ]
+      }
     ],
     related: ["meta-ads-management", "ad-creative"],
   },
@@ -237,9 +334,9 @@ export const services: Service[] = [
     platform: "Scale With Ads™",
     logo: "/projects-logo/scalewithads.webp",
     image: "/projects/scalewithads.webp",
-    metaTitle: "Facebook & Instagram Ads Management | Vaishali Media",
+    metaTitle: "Meta Ads Management Services | Vaishali Media",
     metaDescription:
-      "Done-for-you Facebook and Instagram (Meta) ads management from a team that has spent $50M+ on Meta ads. Strategy, creative testing and scaling in one place.",
+      "Meta ads management services for Facebook and Instagram: strategy, creative, testing and scaling from a team that has spent $50M+ on Meta ads.",
     eyebrow: "Meta Ads Management",
     h1: "Done-For-You Meta Ads Management For Facebook And Instagram",
     intro: [
@@ -326,6 +423,43 @@ export const services: Service[] = [
         answer:
           "We track what matters for the business: lead volume and quality, cost per acquisition, booked calls and revenue, not just clicks and impressions.",
       },
+      {
+        question: "Do Facebook ads work for contractors?",
+        answer:
+          "They can, when the targeting is local, the creative shows real projects, the enquiry step is simple and leads are followed up fast. When contractor campaigns fail, the cause is often the offer or slow follow-up rather than the platform itself.",
+      },
+    ],
+    sections: [
+      {
+        "heading": "Facebook ads for contractors and home-service companies",
+        "paragraphs": [
+          "Facebook and Instagram ads can work very well for roofers, HVAC companies, remodelers and painters, because you can reach homeowners in your exact service area before they start comparing quotes on search. They work when four things line up: tight local targeting, creative that shows real work, an easy way to enquire, and a team that responds fast.",
+          "For most home-service companies we start with Meta lead form ads or a short landing page, targeted by radius or zip code around the areas you serve. Creative leads with before-and-after work, a clear offer and a reason to act now. Budgets are planned around your seasons, such as storm and hail season for roofers or peak summer and winter for HVAC, so spend rises when demand does."
+        ],
+        "bullets": [
+          "Roofing: storm-response and inspection offers, with service-area targeting.",
+          "HVAC: seasonal tune-up and replacement campaigns timed to the weather.",
+          "Remodeling: project showcases for kitchens, baths and additions, aimed at homeowners planning work.",
+          "Painting: before-and-after creative and seasonal exterior campaigns."
+        ],
+        "links": [
+          {
+            "href": "/resources/meta-ads-creative-fatigue/",
+            "label": "Why Meta ads stop working (creative fatigue)"
+          },
+          {
+            "href": "/resources/speed-to-lead-contractors/",
+            "label": "Speed to lead for contractors"
+          }
+        ]
+      },
+      {
+        "heading": "What does Meta ads management cost?",
+        "paragraphs": [
+          "There are always two separate costs. Ad spend is what you pay Meta for the ads to run. The management fee pays for strategy, campaign setup, testing, optimisation and reporting, and creative production may be included or priced separately depending on scope.",
+          "We do not publish a one-size price because the right setup depends on your offer, the markets you target and how much creative you need. Choose your monthly budget range in the enquiry form and we will tell you on the strategy call what is realistic at that level, and whether managed ads make sense for you yet."
+        ]
+      }
     ],
     related: ["ad-creative", "sales-funnels"],
   },
@@ -337,9 +471,9 @@ export const services: Service[] = [
     platform: "Million Dollar Media",
     logo: "/projects-logo/milliondollarmedia.webp",
     image: "/projects/milliondollarmedia.webp",
-    metaTitle: "Ad Creative & Video Ad Production | Vaishali Media",
+    metaTitle: "Facebook Ad Creative Agency: Video & Static Ads | Vaishali Media",
     metaDescription:
-      "Scroll-stopping video ads, AI-powered video and static ad creative for Facebook, Instagram and Reels, with fast turnaround. Produced by Million Dollar Media.",
+      "Facebook and Instagram ad creative agency: scroll-stopping video, UGC-style and static ads built for testing, with fast turnaround and fresh angles.",
     eyebrow: "Ad Creative",
     h1: "Ad Creative And Video That Stops The Scroll",
     intro: [
@@ -425,6 +559,44 @@ export const services: Service[] = [
         answer:
           "We use AI tools where they make production faster and better, alongside human scripting, editing and strategy.",
       },
+      {
+        question: "What sizes do Facebook and Instagram ad creatives need?",
+        answer:
+          "Plan for vertical 9:16 for Reels and Stories and 4:5 or 1:1 for feed placements, at 1080 pixels wide. We deliver each ad in the formats your placements need so nothing is cropped awkwardly.",
+      },
+    ],
+    sections: [
+      {
+        "heading": "Facebook ad creative best practices we build into every ad",
+        "paragraphs": [
+          "Creative is the biggest lever in paid social, because Meta’s delivery system uses the ad itself to decide who sees it. Every ad we produce is built to a few rules that hold up across industries."
+        ],
+        "bullets": [
+          "Hook in the first seconds: the opening frame and line decide whether anyone keeps watching.",
+          "Made for sound off: captions and on-screen text carry the message without audio.",
+          "Vertical first: 9:16 for Reels and Stories and 4:5 or 1:1 for feeds, so the ad fills the screen.",
+          "One message and one action per ad, so the viewer knows exactly what to do next.",
+          "Several angles per offer, so you can test which reason to buy works best."
+        ],
+        "links": [
+          {
+            "href": "/resources/meta-ads-creative-fatigue/",
+            "label": "How to spot creative fatigue"
+          }
+        ]
+      },
+      {
+        "heading": "Why ads need fresh creative on a schedule",
+        "paragraphs": [
+          "Even a winning ad wears out as the same people see it again and again. Results slip, costs climb, and it is easy to blame targeting or budget instead. A steady pipeline of new hooks, angles and formats keeps performance stable, which is why we plan creative in rounds rather than one-off batches."
+        ],
+        "links": [
+          {
+            "href": "/services/meta-ads-management/",
+            "label": "Meta ads management"
+          }
+        ]
+      }
     ],
     related: ["meta-ads-management", "sales-funnels"],
   },

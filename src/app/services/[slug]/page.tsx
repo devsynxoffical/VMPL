@@ -129,7 +129,7 @@ export default async function ServicePage({
       <section className="bg-white/60 px-4 py-14 lg:px-6 lg:py-20">
         <div className="mx-auto max-w-6xl">
           <h2 className="text-display max-w-[24ch] text-[clamp(1.6rem,3vw,2.4rem)] font-extrabold leading-tight tracking-tight">
-            Why {s.name} usually breaks down
+            Where {s.name.toLowerCase()} usually goes wrong
           </h2>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {s.problems.map((p) => (
@@ -205,6 +205,42 @@ export default async function ServicePage({
           </div>
         </div>
       </section>
+
+      {/* In-depth sections: trade-specific detail and buyer questions */}
+      {s.sections && s.sections.length > 0 && (
+        <section className="px-4 py-14 lg:px-6 lg:py-20">
+          <div className="mx-auto max-w-3xl space-y-12">
+            {s.sections.map((sec) => (
+              <div key={sec.heading}>
+                <h2 className="text-display text-[clamp(1.5rem,2.8vw,2.2rem)] font-extrabold leading-tight tracking-tight">
+                  {sec.heading}
+                </h2>
+                {sec.paragraphs.map((para) => (
+                  <p key={para.slice(0, 40)} className="mt-4 text-[16px] leading-relaxed text-muted">
+                    {para}
+                  </p>
+                ))}
+                {sec.bullets && (
+                  <ul className="mt-4 list-disc space-y-2 pl-5 text-[16px] leading-relaxed text-muted">
+                    {sec.bullets.map((b) => (
+                      <li key={b.slice(0, 40)}>{b}</li>
+                    ))}
+                  </ul>
+                )}
+                {sec.links && (
+                  <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-semibold">
+                    {sec.links.map((l) => (
+                      <Link key={l.href} href={l.href} className="focus-ring text-[var(--brand-purple)] underline underline-offset-4">
+                        {l.label}
+                      </Link>
+                    ))}
+                  </p>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="bg-white/60 px-4 py-14 lg:px-6 lg:py-20">

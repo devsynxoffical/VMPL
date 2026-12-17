@@ -6,7 +6,7 @@ import { CtaButton } from "@/components/services/CtaButton";
 import { services } from "@/services";
 import { jsonLd, servicesHubStructuredData } from "@/lib/structured-data";
 
-const title = "Growth Marketing Services | Vaishali Media Productions";
+const title = "Marketing Services: Leads, Funnels & Meta Ads | Vaishali Media";
 const description =
   "Lead generation, sales funnels, Facebook and Instagram ads management and ad creative from one connected team. Explore every Vaishali Media service.";
 

@@ -11,8 +11,8 @@ export const dynamic = "force-static";
  *  a build-time date would tell Google every page changes on every deploy. */
 const UPDATED = {
   home: "2026-12-16",
-  services: "2026-12-16",
-  locations: "2026-12-11",
+  services: "2026-12-17",
+  locations: "2026-12-17",
   cities: "2026-12-16",
   legal: "2026-12-16",
 };

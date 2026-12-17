@@ -410,3 +410,22 @@ export function simplePageStructuredData(p: {
     ],
   };
 }
+
+/** Title, description, canonical, Open Graph and Twitter tags for one page. */
+export function pageMetadata(p: { title: string; description: string; path: string; locale?: string }) {
+  return {
+    title: p.title,
+    description: p.description,
+    alternates: { canonical: p.path },
+    openGraph: {
+      type: "website" as const,
+      url: p.path,
+      siteName: "Vaishali Media Productions LLC",
+      locale: p.locale ?? "en_US",
+      title: p.title,
+      description: p.description,
+      images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Vaishali Media Productions LLC" }],
+    },
+    twitter: { card: "summary_large_image" as const, title: p.title, description: p.description, images: ["/og-image.jpg"] },
+  };
+}

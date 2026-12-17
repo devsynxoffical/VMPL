@@ -2,17 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
 import { site } from "@/content";
-import { simplePageStructuredData } from "@/lib/structured-data";
+import { pageMetadata, simplePageStructuredData } from "@/lib/structured-data";
 
 const title = "Impressum | Vaishali Media Productions LLC";
 const description =
   "Impressum und Anbieterkennzeichnung der Vaishali Media Productions LLC: Unternehmen, Vertretung und Kontakt.";
 
-export const metadata: Metadata = {
-  title,
-  description,
-  alternates: { canonical: "/impressum/" },
-};
+export const metadata: Metadata = pageMetadata({ title, description, path: "/impressum/", locale: "de_DE" });
 
 export default function ImpressumPage() {
   const a = site.address;

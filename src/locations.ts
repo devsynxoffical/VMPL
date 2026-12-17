@@ -86,11 +86,11 @@ export const countries: Country[] = [
     name: "United States",
     lang: "en",
     primary: true,
-    metaTitle: "Growth Marketing Agency in the USA | Vaishali Media",
+    metaTitle: "Meta Ads & Lead Generation Agency in the USA | Vaishali Media",
     metaDescription:
       "Lead generation, sales funnels, Facebook and Instagram ads and ad creative for US businesses, built around TCPA, CAN-SPAM and state privacy laws.",
     eyebrow: "United States",
-    h1: "Growth Marketing For Businesses Across The United States",
+    h1: "Meta Ads, Lead Generation And Funnels Across The United States",
     intro: [
       "The United States is our home market. Every brand in the Vaishali Media ecosystem (Contractor Leads, Million Dollar Funnels, Scale With Ads and Million Dollar Media) was built first for American businesses, and the team behind it has spent over $50M on Meta ads.",
       "Selling across the US means working with very different regions, time zones and consumer rules. A roofing company in Texas, a coach in California and an agency in New York need different offers and messaging, but they all need the same system underneath: a steady flow of prospects, creative that gets attention, ads that scale and a funnel that turns clicks into booked calls.",
@@ -169,11 +169,11 @@ export const countries: Country[] = [
     code: "GB",
     name: "United Kingdom",
     lang: "en",
-    metaTitle: "Growth Marketing Agency in the UK | Vaishali Media",
+    metaTitle: "Lead Generation & Meta Ads Agency in the UK | Vaishali Media",
     metaDescription:
       "Facebook and Instagram ads, sales funnels, lead generation and ad creative for UK businesses, set up around UK GDPR, PECR and the CAP Code.",
     eyebrow: "United Kingdom",
-    h1: "Growth Marketing For UK Businesses",
+    h1: "Lead Generation And Meta Ads For UK Businesses",
     intro: [
       "UK buyers respond to different language, proof and offers than American ones. Hype that works in a US ad can read as untrustworthy in Britain, and UK rules on consent and advertising claims are stricter.",
       "We help UK businesses build the same connected growth system we run in the US (creative, Meta ads, funnels and lead flow), adapted for British audiences, pricing in pounds and UK marketing rules.",
@@ -250,11 +250,11 @@ export const countries: Country[] = [
     code: "AU",
     name: "Australia",
     lang: "en",
-    metaTitle: "Growth Marketing Agency in Australia | Vaishali Media",
+    metaTitle: "Meta Ads Agency in Australia: Leads & Funnels | Vaishali Media",
     metaDescription:
       "Facebook and Instagram ads, sales funnels and ad creative for Australian businesses, built around the Spam Act, Privacy Act and Australian Consumer Law.",
     eyebrow: "Australia",
-    h1: "Growth Marketing For Australian Businesses",
+    h1: "Meta Ads And Lead Generation For Australian Businesses",
     intro: [
       "Australian buyers are quick to spot over-the-top marketing, and Australian Consumer Law takes misleading claims seriously. What works is clear offers, real proof and fast follow-up.",
       "We build connected growth systems for Australian businesses (creative, Meta ads and funnels), with pricing in Australian dollars, Australian spelling and the Spam Act's consent rules built in from day one.",
@@ -329,11 +329,11 @@ export const countries: Country[] = [
     code: "CA",
     name: "Canada",
     lang: "en",
-    metaTitle: "Growth Marketing Agency in Canada | Vaishali Media",
+    metaTitle: "Lead Generation & Meta Ads Agency in Canada | Vaishali Media",
     metaDescription:
       "Facebook and Instagram ads, sales funnels and ad creative for Canadian businesses, built for CASL consent, PIPEDA and Quebec's French-language rules.",
     eyebrow: "Canada",
-    h1: "Growth Marketing For Canadian Businesses",
+    h1: "Lead Generation And Meta Ads For Canadian Businesses",
     intro: [
       "Canada shares time zones and a lot of media with the US, but its marketing rules are very different. Canada's anti-spam law (CASL) is one of the strictest in the world, and Quebec has its own language and privacy requirements.",
       "We build connected growth systems for Canadian businesses (creative, Meta ads and funnels), with CAD pricing, CASL-ready consent and French-language creative where your market needs it.",
@@ -410,7 +410,7 @@ export const countries: Country[] = [
     metaDescription:
       "Facebook- und Instagram-Werbung, Sales Funnels und Werbe-Creatives für Unternehmen in Deutschland, DSGVO-konform mit Double-Opt-in und Impressum.",
     eyebrow: "Deutschland",
-    h1: "Wachstumsmarketing Für Unternehmen In Deutschland",
+    h1: "Meta Ads, Leads Und Sales Funnels Für Unternehmen In Deutschland",
     intro: [
       "Deutsche Kundinnen und Kunden erwarten Klarheit, Belege und Seriosität. Übertriebene Versprechen schaden mehr, als sie nützen, und die rechtlichen Anforderungen an Datenschutz und E-Mail-Marketing sind streng.",
       "Wir bauen für Unternehmen in Deutschland dasselbe vernetzte Wachstumssystem wie in den USA: Creatives, Meta-Werbung, Funnels und Lead-Generierung, angepasst an den deutschen Markt, mit Preisen in Euro, deutschsprachigen Anzeigen und DSGVO-konformen Prozessen.",
@@ -501,11 +501,11 @@ export const countries: Country[] = [
     code: "AE",
     name: "United Arab Emirates",
     lang: "en",
-    metaTitle: "Growth Marketing Agency in Dubai & the UAE | Vaishali Media",
+    metaTitle: "Meta Ads Agency in Dubai & the UAE | Vaishali Media",
     metaDescription:
       "Facebook and Instagram ads, sales funnels and bilingual Arabic and English ad creative for businesses in Dubai, Abu Dhabi and across the UAE.",
     eyebrow: "UAE · Dubai",
-    h1: "Growth Marketing For Businesses In Dubai And The UAE",
+    h1: "Meta Ads And Lead Generation For Businesses In Dubai And The UAE",
     intro: [
       "The UAE is one of the most competitive advertising markets in the world, with a highly international, mobile-first audience. Most campaigns need to work in both English and Arabic, and buyers expect a premium look and fast responses.",
       "We build connected growth systems for UAE businesses (creative, Meta ads and funnels), with bilingual creative, AED pricing and follow-up that runs on Gulf time.",

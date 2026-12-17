@@ -2,17 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
 import { site } from "@/content";
-import { simplePageStructuredData } from "@/lib/structured-data";
+import { pageMetadata, simplePageStructuredData } from "@/lib/structured-data";
 
 const title = "Website Terms of Use | Vaishali Media Productions LLC";
 const description =
   "The terms that apply when you use the Vaishali Media Productions LLC website, including content ownership, results claims and links to other sites.";
 
-export const metadata: Metadata = {
-  title,
-  description,
-  alternates: { canonical: "/terms/" },
-};
+export const metadata: Metadata = pageMetadata({ title, description, path: "/terms/" });
 
 export default function TermsPage() {
   return (

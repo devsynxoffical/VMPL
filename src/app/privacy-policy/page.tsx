@@ -2,18 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
 import { site } from "@/content";
-import { simplePageStructuredData } from "@/lib/structured-data";
+import { pageMetadata, simplePageStructuredData } from "@/lib/structured-data";
 
 const title = "Privacy Policy | Vaishali Media Productions LLC";
 const description =
   "How Vaishali Media Productions LLC collects, uses and protects personal data from this website, its enquiry form, Google Analytics and the Meta Pixel.";
 const UPDATED = "16 December 2026";
 
-export const metadata: Metadata = {
-  title,
-  description,
-  alternates: { canonical: "/privacy-policy/" },
-};
+export const metadata: Metadata = pageMetadata({ title, description, path: "/privacy-policy/" });
 
 export default function PrivacyPolicyPage() {
   return (
