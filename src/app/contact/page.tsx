@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
 import { CtaButton } from "@/components/services/CtaButton";
-import { site } from "@/content";
+import { addressLine, site } from "@/content";
 import { services } from "@/services";
 import { countries } from "@/locations";
 import { simplePageStructuredData } from "@/lib/structured-data";
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   const a = site.address;
-  const hasAddress = Boolean(a.street && a.city);
+  const hasAddress = Boolean(a.city);
   return (
     <SimplePage
       label="Contact"
@@ -60,8 +60,15 @@ export default function ContactPage() {
         )}
         {hasAddress && (
           <li>
-            Address: {a.street}, {a.city}
-            {a.region ? `, ${a.region}` : ""} {a.postalCode}, {a.country}
+            Office: {addressLine(a)}
+          </li>
+        )}
+        {site.googleBusinessProfile && (
+          <li>
+            Google Business Profile:{" "}
+            <a href={site.googleBusinessProfile} target="_blank" rel="noopener">
+              View Vaishali Media Productions on Google
+            </a>
           </li>
         )}
       </ul>

@@ -10,15 +10,23 @@ export const site = {
   /** Registered business address. Shown on /contact/ and /impressum/ and added to the
    *  Organization schema once filled in. Leave fields empty until confirmed. */
   address: {
+    /** House/street line. Still needed for a complete Impressum. */
     street: "",
-    city: "",
-    region: "",
+    /** Neighbourhood, as listed on the Google Business Profile. */
+    locality: "Rajouri Garden",
+    city: "New Delhi",
+    region: "Delhi",
     postalCode: "",
-    country: "US",
+    /** ISO 3166-1 alpha-2 code. */
+    country: "IN",
+    countryName: "India",
   },
+  /** Google Business Profile (share link from Google Maps). Linked on /contact/, in the
+   *  footer and in the Organization schema. The same profile is used on the group's other sites. */
+  googleBusinessProfile: "https://share.google/mzNtE3dN27B7hNJGo",
   /** Public company profiles (Google Business Profile share link, company LinkedIn page, ...).
    *  Added to the Organization schema as sameAs. Only list profiles that are live. */
-  companyProfiles: [] as string[],
+  companyProfiles: ["https://share.google/mzNtE3dN27B7hNJGo"] as string[],
   bookingLink: "#solutions",
   /** Founder's personal profiles. Shown as links on the homepage. Not used in the
    *  schema while they carry a different surname from the founder name on the site. */
@@ -712,3 +720,7 @@ export const sidebarClientLogos = [
   "/client-logo/logo-21.png",
   "/client-logo/logo-22.png",
 ] as const;
+
+/** One-line address from the fields that are filled in, e.g. "Rajouri Garden, New Delhi, Delhi, India". */
+export const addressLine = (a: typeof site.address = site.address) =>
+  [a.street, a.locality, a.city, a.region, a.postalCode, a.countryName].filter(Boolean).join(", ");

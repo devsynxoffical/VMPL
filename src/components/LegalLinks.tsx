@@ -19,6 +19,11 @@ export function LegalLinks({ className = "" }: { className?: string }) {
             {l.label}
           </Link>
         ))}
+        {site.googleBusinessProfile && (
+          <a href={site.googleBusinessProfile} target="_blank" rel="noopener" className="focus-ring hover:text-accent">
+            Google Business Profile
+          </a>
+        )}
       </nav>
       <p>
         © {new Date().getFullYear()} {site.name}

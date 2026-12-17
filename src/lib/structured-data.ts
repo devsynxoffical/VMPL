@@ -9,7 +9,17 @@ const WEBSITE_ID = `${SITE_URL}/#website`;
 /** Serialize JSON-LD safely for a <script> tag. */
 export const jsonLd = (data: unknown) => JSON.stringify(data).replace(/</g, "\\u003c");
 
-const hasAddress = Boolean(site.address.street && site.address.city);
+const hasAddress = Boolean(site.address.city);
+const postalAddress = {
+  "@type": "PostalAddress",
+  ...(site.address.street || site.address.locality
+    ? { streetAddress: [site.address.street, site.address.locality].filter(Boolean).join(", ") }
+    : {}),
+  addressLocality: site.address.city,
+  ...(site.address.region ? { addressRegion: site.address.region } : {}),
+  ...(site.address.postalCode ? { postalCode: site.address.postalCode } : {}),
+  addressCountry: site.address.country,
+};
 
 const organization = {
   "@type": "Organization",
@@ -24,13 +34,12 @@ const organization = {
   ...(site.phone ? { telephone: `+${site.phone}` } : {}),
   ...(hasAddress
     ? {
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: site.address.street,
-          addressLocality: site.address.city,
-          addressRegion: site.address.region,
-          postalCode: site.address.postalCode,
-          addressCountry: site.address.country,
+        address: postalAddress,
+        location: {
+          "@type": "Place",
+          name: `${site.name}, ${site.address.locality || site.address.city}`,
+          address: postalAddress,
+          ...(site.googleBusinessProfile ? { hasMap: site.googleBusinessProfile } : {}),
         },
       }
     : {}),

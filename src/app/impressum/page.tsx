@@ -12,7 +12,7 @@ export const metadata: Metadata = pageMetadata({ title, description, path: "/imp
 
 export default function ImpressumPage() {
   const a = site.address;
-  const hasAddress = Boolean(a.street && a.city);
+  const hasAddress = Boolean(a.city);
   return (
     <SimplePage
       label="Impressum"
@@ -35,12 +35,12 @@ export default function ImpressumPage() {
         {hasAddress && (
           <>
             <br />
-            {a.street}
+            {[a.street, a.locality].filter(Boolean).join(", ")}
             <br />
-            {a.postalCode} {a.city}
+            {[a.postalCode, a.city].filter(Boolean).join(" ")}
             {a.region ? `, ${a.region}` : ""}
             <br />
-            {a.country === "US" ? "USA" : a.country}
+            {a.country === "IN" ? "Indien" : a.countryName}
           </>
         )}
       </p>
