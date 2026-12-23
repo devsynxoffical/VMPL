@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { PageShell } from "@/components/PageShell";
 import { homeStructuredData, jsonLd } from "@/lib/structured-data";
 
-const HOME_TITLE = "Lead Generation & Meta Ads Agency | Vaishali Media";
+const HOME_TITLE = "Performance Marketing Agency in New Delhi | Vaishali Media";
 const HOME_DESCRIPTION =
-  "Lead generation agency for contractors and service businesses: Meta ads, sales funnels and ad creative run as one system. Book a free strategy call.";
+  "Performance marketing agency in New Delhi running Meta ads, sales funnels, ad creative and lead generation for service businesses worldwide. Book a free call.";
 
 export const metadata: Metadata = {
   title: { absolute: HOME_TITLE },

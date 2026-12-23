@@ -17,6 +17,7 @@ import { StatementSection } from "@/components/StatementSection";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { MainContent } from "@/components/MainContent";
 import { HomeFooter } from "@/components/HomeFooter";
+import { HomeIntro } from "@/components/HomeIntro";
 
 export function PageShell() {
   return (
@@ -36,6 +37,7 @@ export function PageShell() {
               <Team />
               <StatementSection />
               <Faq />
+              <HomeIntro />
               <HomeFooter />
             </MainContent>
           </main>
