@@ -6,3 +6,8 @@
 | 2026-12-17 | 4 service pages, 6 country pages, legal pages | Keyword titles, new sections and FAQs, own OG tags | 8b5c721 |
 | 2026-12-18 | site-wide schema, /contact/, /impressum/, footers | Business Profile link and New Delhi office | ec89aa4 |
 | 2026-12-23 | / | Title and description for "performance marketing agency" New Delhi; "What we do" answer with links to all service pages | see git log |
+| 2026-12-23 (evening) | / | Verified live (200, title, canonical, schema, 32 links, no console errors, mobile and desktop); IndexNow sent | none |
+| 2026-12-23 (evening) | /resources/speed-to-lead-contractors/ | Section "speed to lead metrics", 2 FAQs (definition, automation), Updated date | see git log |
+| 2026-12-23 (evening) | /resources/meta-ads-creative-fatigue/ | 2 FAQs (definition, how to check in Ads Manager), Updated date | see git log |
+| 2026-12-23 (evening) | /resources/what-is-a-high-ticket-sales-funnel/ | Section "high-ticket sales funnel example" (illustrative), Updated date | see git log |
+| 2026-12-23 (evening) | guide template, sitemap | dateModified in BlogPosting schema, og modifiedTime, "Updated" line, sitemap lastmod | see git log |

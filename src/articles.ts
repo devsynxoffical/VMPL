@@ -16,6 +16,8 @@ export type Article = {
   excerpt: string;
   category: string;
   datePublished: string;
+  /** Last substantive update, YYYY-MM-DD. Shown as "Updated" and used as dateModified. */
+  dateModified?: string;
   /** Body words / 220, rounded up */
   readingMinutes: number;
   sections: { heading: string; paragraphs: string[]; bullets?: string[] }[];
@@ -37,7 +39,8 @@ export const articles: Article[] = [
       "A practical follow-up system for contractors and home-service businesses: how fast to respond, what cadence to run, how to score leads and which CRM stages to use.",
     category: "Lead Generation",
     datePublished: "2026-12-11",
-    readingMinutes: 7,
+    dateModified: "2026-12-23",
+    readingMinutes: 8,
     sections: [
       {
         heading: "How should contractors follow up with new leads?",
@@ -119,8 +122,32 @@ export const articles: Article[] = [
           "Buying more leads before fixing the follow-up on the leads you already have.",
         ],
       },
+      {
+        heading: "Which speed to lead metrics should you track?",
+        paragraphs: [
+          "You cannot improve a response time you do not measure. Pull these numbers from your CRM or call log every week, and split them by lead source and by time of day, because the gaps usually hide in evenings, weekends and one particular source.",
+        ],
+        bullets: [
+          "Time to first contact attempt: use the median, not the average, so one lead left overnight does not hide the rest.",
+          "Share of leads with a first attempt within five minutes during business hours.",
+          "Contact rate: leads you actually spoke with, divided by leads received.",
+          "Attempts before contact: how many calls and texts it takes to reach a typical lead.",
+          "Appointment rate: estimates or calls booked, divided by leads received.",
+          "Leads with no attempt at all: this number should be zero.",
+        ],
+      },
     ],
     faqs: [
+      {
+        question: "What does speed to lead mean?",
+        answer:
+          "Speed to lead is the time between a prospect contacting you, by form, call or message, and your first real attempt to speak with them. A short gap matters because homeowners often ask several companies at once, and the first useful conversation usually books the estimate. It is measured in minutes, not days.",
+      },
+      {
+        question: "Can speed to lead be automated?",
+        answer:
+          "The first touch can. A CRM can send an instant text and email when a lead arrives, ring the on-call phone, assign the lead to a person and create a call task with a reminder. The call itself still needs a person, so automation buys time and makes sure nobody forgets, but does not replace the conversation.",
+      },
       {
         question: "How quickly should a contractor call back a new lead?",
         answer:
@@ -265,6 +292,7 @@ export const articles: Article[] = [
       "Why winning Facebook and Instagram ads stop working, how to read the signs in frequency, CTR, CPM and CPA, and how to keep fresh creative coming.",
     category: "Paid Ads",
     datePublished: "2026-12-11",
+    dateModified: "2026-12-23",
     readingMinutes: 6,
     sections: [
       {
@@ -335,6 +363,16 @@ export const articles: Article[] = [
     ],
     faqs: [
       {
+        question: "What is creative fatigue in Facebook ads?",
+        answer:
+          "Creative fatigue is when an ad that used to perform well starts to decline because the same people have seen it too often. Its signs are frequency rising while click-through rate falls and cost per result climbs. The audience has not changed its mind about the offer; it has simply stopped noticing that ad.",
+      },
+      {
+        question: "How do you check for creative fatigue in Ads Manager?",
+        answer:
+          "Open the campaign at ad level and add frequency, CPM, link click-through rate and cost per result as columns. Compare the last seven days with the ad's first weeks, using the date range comparison. Fatigue shows up as falling click-through rate and rising cost on the oldest, highest-spend ads, while newer ads hold steady.",
+      },
+      {
         question: "What frequency is too high on Meta ads?",
         answer:
           "There is no single number that applies to every account. The right level depends on your audience size, offer and how long the buying cycle is. Watch for frequency rising at the same time as CTR falls and cost per result rises. That combination matters more than any fixed threshold.",
@@ -363,7 +401,8 @@ export const articles: Article[] = [
       "How high-ticket funnels move a stranger from an ad to a qualified sales call, the stages that matter most, and the numbers to track at each step.",
     category: "Funnels",
     datePublished: "2026-12-11",
-    readingMinutes: 6,
+    dateModified: "2026-12-23",
+    readingMinutes: 7,
     sections: [
       {
         heading: "What is a high-ticket sales funnel?",
@@ -437,6 +476,21 @@ export const articles: Article[] = [
           "Cost per booked call and cost per acquired customer.",
           "Revenue per call and time from first touch to sale.",
           "All of the above split by ad campaign and creative, so you scale what produces customers, not just cheap leads.",
+        ],
+      },
+      {
+        heading: "What does a high-ticket sales funnel look like? An example",
+        paragraphs: [
+          "Here is how the stages fit together for a kitchen remodeling company selling full renovations. It is an illustrative example of the structure, not a client case, and the steps carry over to coaching, consulting and other offers that close on a call.",
+        ],
+        bullets: [
+          "Ad: a short Facebook and Instagram video showing a finished kitchen and the owner explaining how the project runs, aimed at homeowners in the service area.",
+          "Landing page: one clear offer, such as a free design consultation, with photos of past work, reviews and an outline of the process.",
+          "Application: a few questions on project type, timeline, budget range and postcode, so the team knows who they are talking to.",
+          "Routing: good fits see the calendar straight away; people outside the area or budget get a helpful planning guide instead of a booking.",
+          "Confirmation and reminders: an instant text and email with the call time, plus reminders the day before and an hour before.",
+          "Sales call: the designer confirms the scope, explains the next steps and books a home visit or sends a proposal.",
+          "Follow-up: a planned sequence of calls, texts and emails after the proposal, tracked in CRM stages until the project is won or closed.",
         ],
       },
     ],

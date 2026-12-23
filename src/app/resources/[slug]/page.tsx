@@ -33,6 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: a.metaTitle,
       description: a.metaDescription,
       publishedTime: a.datePublished,
+      ...(a.dateModified ? { modifiedTime: a.dateModified } : {}),
       section: a.category,
       images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Vaishali Media Productions LLC" }],
     },
@@ -49,12 +50,9 @@ export default async function ArticlePage({ params }: Props) {
   const services = a.relatedServices.map(getService).filter((s) => s !== undefined);
   const locations = a.relatedLocations.map(getCountry).filter((c) => c !== undefined);
   const more = articles.filter((x) => x.slug !== a.slug);
-  const date = new Date(a.datePublished + "T00:00:00Z").toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "UTC",
-  });
+  const fmt = (d: string) =>
+    new Date(d + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+  const date = fmt(a.datePublished);
 
   return (
     <ServiceChrome>
@@ -68,7 +66,13 @@ export default async function ArticlePage({ params }: Props) {
             <h1 className="text-display mt-5 text-[clamp(1.9rem,4.2vw,3.2rem)] font-extrabold leading-[1.08] tracking-tight">{a.title}</h1>
             <p className="mt-5 text-[17px] leading-relaxed text-muted">{a.excerpt}</p>
             <p className="mt-5 text-xs text-foreground/55">
-              By the Vaishali Media team · <time dateTime={a.datePublished}>{date}</time> · {a.readingMinutes} min read
+              By the Vaishali Media team · <time dateTime={a.datePublished}>{date}</time>
+              {a.dateModified && a.dateModified !== a.datePublished && (
+                <>
+                  {" "}· Updated <time dateTime={a.dateModified}>{fmt(a.dateModified)}</time>
+                </>
+              )}{" "}
+              · {a.readingMinutes} min read
             </p>
           </div>
         </header>

@@ -355,6 +355,7 @@ export function articleStructuredData(a: {
   title: string;
   metaDescription: string;
   datePublished: string;
+  dateModified?: string;
   category: string;
   faqs: { question: string; answer: string }[];
 }) {
@@ -371,7 +372,7 @@ export function articleStructuredData(a: {
         headline: a.title,
         description: a.metaDescription,
         datePublished: a.datePublished,
-        dateModified: a.datePublished,
+        dateModified: a.dateModified ?? a.datePublished,
         articleSection: a.category,
         inLanguage: "en",
         image: `${SITE_URL}/og-image.jpg`,
