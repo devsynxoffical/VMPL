@@ -6,7 +6,13 @@ export const site = {
   /** Phone in international format, digits only with country code (e.g. "15551234567").
    *  Used for the floating Call and WhatsApp buttons; they stay hidden while empty. */
   phone: "",
-  whatsappMessage: "Hi Vaishali Media, I'd like to talk about growing my business.",
+  /** WhatsApp number, digits only with country code. Shown as a WhatsApp chat link everywhere. */
+  whatsapp: "13312843670",
+  /** How the WhatsApp number is written on the page. */
+  whatsappDisplay: "+1 (331) 284-3670",
+  /** Pre-filled first message when someone opens the WhatsApp chat from the site. */
+  whatsappMessage:
+    "Hello Vaishali Media Productions LLC, I found you on vaishalimediaproductionsllc.com and I'd like to talk about growing my business.",
   /** Registered business address. Shown on /contact/ and /impressum/ and added to the
    *  Organization schema once filled in. Leave fields empty until confirmed. */
   address: {
@@ -724,3 +730,7 @@ export const sidebarClientLogos = [
 /** One-line address from the fields that are filled in, e.g. "Rajouri Garden, New Delhi, Delhi, India". */
 export const addressLine = (a: typeof site.address = site.address) =>
   [a.street, a.locality, a.city, a.region, a.postalCode, a.countryName].filter(Boolean).join(", ");
+
+/** WhatsApp chat link with the pre-filled greeting. */
+export const whatsappLink = () =>
+  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(site.whatsappMessage)}`;

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { statementSection, site, solutions } from "@/content";
+import { statementSection, site, solutions, whatsappLink } from "@/content";
 import { gsap, registerGsap } from "@/lib/gsap";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useContactModal } from "@/context/ContactModalContext";
@@ -327,6 +327,24 @@ export function StatementSection() {
                 {copied ? "Copied" : "Copy"}
               </span>
             </button>
+
+            {site.whatsapp && (
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => window.gtag?.("event", "contact_click", { method: "whatsapp", page_path: window.location.pathname })}
+                className="focus-ring flex items-center justify-between rounded-2xl border border-[#25D366]/30 bg-[#f3fcf6] px-5 py-4 text-left transition-colors hover:border-[#25D366]/60 hover:bg-white"
+              >
+                <span className="min-w-0">
+                  <span className="block text-[10px] font-bold uppercase tracking-[0.14em] text-muted">WhatsApp</span>
+                  <span className="mt-0.5 block truncate text-[13px] font-semibold text-foreground">{site.whatsappDisplay}</span>
+                </span>
+                <span className="shrink-0 rounded-full bg-[#25D366] px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-white">
+                  Chat
+                </span>
+              </a>
+            )}
 
             <div className="grid grid-cols-2 gap-2.5">
               <a

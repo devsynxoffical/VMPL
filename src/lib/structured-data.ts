@@ -71,7 +71,7 @@ const organization = {
     "@type": "ContactPoint",
     contactType: "sales",
     email: site.email,
-    ...(site.phone ? { telephone: `+${site.phone}` } : {}),
+    ...(site.phone || site.whatsapp ? { telephone: `+${site.phone || site.whatsapp}` } : {}),
     url: `${SITE_URL}/contact/`,
     availableLanguage: ["English", "German"],
   },

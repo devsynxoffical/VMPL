@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
-import { navItems, navSectionIds, site, hero, sidebarClientLogos } from "@/content";
+import { navItems, navSectionIds, site, hero, sidebarClientLogos, whatsappLink } from "@/content";
 import { useScrollSpy } from "@/hooks/useScrollSpy";
 import { useHeroScroll } from "@/context/HeroScrollContext";
 import { useContactModal } from "@/context/ContactModalContext";
@@ -321,6 +321,18 @@ export function SideNav() {
             )}
           </button>
         </div>
+
+        {site.whatsapp && (
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="focus-ring flex items-center justify-between gap-2 rounded-[18px] bg-[#25D366] px-3 py-2 text-white"
+          >
+            <span className="text-[9px] font-bold uppercase tracking-wide sm:text-[10px]">WhatsApp</span>
+            <span className="text-[9px] font-semibold sm:text-[10px]">{site.whatsappDisplay}</span>
+          </a>
+        )}
 
         <button
           type="button"

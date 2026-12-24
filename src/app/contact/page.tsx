@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
 import { CtaButton } from "@/components/services/CtaButton";
-import { addressLine, site } from "@/content";
+import { addressLine, site, whatsappLink } from "@/content";
 import { services } from "@/services";
 import { countries } from "@/locations";
 import { simplePageStructuredData } from "@/lib/structured-data";
@@ -53,9 +53,17 @@ export default function ContactPage() {
         <li>
           Email: <a href={`mailto:${site.email}`}>{site.email}</a>
         </li>
+        {site.whatsapp && (
+          <li>
+            WhatsApp:{" "}
+            <a href={whatsappLink()} target="_blank" rel="noopener">
+              {site.whatsappDisplay}
+            </a>
+          </li>
+        )}
         {site.phone && (
           <li>
-            Phone and WhatsApp: <a href={`tel:+${site.phone}`}>+{site.phone}</a>
+            Phone: <a href={`tel:+${site.phone}`}>+{site.phone}</a>
           </li>
         )}
         {hasAddress && (

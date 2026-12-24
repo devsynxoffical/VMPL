@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/BrandLogo";
 import { LegalLinks } from "@/components/LegalLinks";
-import { site } from "@/content";
+import { site, whatsappLink } from "@/content";
 import { services } from "@/services";
 import { countries } from "@/locations";
 import { cities } from "@/cities";
@@ -20,6 +20,11 @@ export function HomeFooter() {
           <a href={`mailto:${site.email}`} className={`${linkClass} mt-3 block break-all`}>
             {site.email}
           </a>
+          {site.whatsapp && (
+            <a href={whatsappLink()} target="_blank" rel="noopener" className={`${linkClass} mt-2 block`}>
+              WhatsApp {site.whatsappDisplay}
+            </a>
+          )}
         </div>
         <div>
           <p className="font-bold">Services</p>

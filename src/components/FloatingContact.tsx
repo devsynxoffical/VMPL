@@ -1,6 +1,6 @@
 "use client";
 
-import { site } from "@/content";
+import { site, whatsappLink } from "@/content";
 
 type Method = "whatsapp" | "call" | "email";
 
@@ -15,10 +15,10 @@ export function FloatingContact() {
   const phone = site.phone.replace(/\D/g, "");
   const items: { method: Method; href: string; label: string; className: string; icon: React.ReactNode; external?: boolean }[] = [];
 
-  if (phone) {
+  if (site.whatsapp) {
     items.push({
       method: "whatsapp",
-      href: `https://wa.me/${phone}?text=${encodeURIComponent(site.whatsappMessage)}`,
+      href: whatsappLink(),
       label: "Chat with us on WhatsApp",
       className: "bg-[#25D366]",
       external: true,
@@ -28,6 +28,9 @@ export function FloatingContact() {
         </svg>
       ),
     });
+  }
+
+  if (phone) {
     items.push({
       method: "call",
       href: `tel:+${phone}`,

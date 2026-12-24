@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SimplePage } from "@/components/pages/SimplePage";
-import { site } from "@/content";
+import { site, whatsappLink } from "@/content";
 import { pageMetadata, simplePageStructuredData } from "@/lib/structured-data";
 
 const title = "Impressum | Vaishali Media Productions LLC";
@@ -51,6 +51,15 @@ export default function ImpressumPage() {
       <h2>Kontakt</h2>
       <p>
         E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a>
+        {site.whatsapp && (
+          <>
+            <br />
+            WhatsApp:{" "}
+            <a href={whatsappLink()} target="_blank" rel="noopener">
+              {site.whatsappDisplay}
+            </a>
+          </>
+        )}
         {site.phone && (
           <>
             <br />

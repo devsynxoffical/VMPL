@@ -6,7 +6,7 @@ import { ContactModal } from "@/components/ContactModal";
 import { BrandLogo } from "@/components/BrandLogo";
 import { CtaButton, MobileCta } from "@/components/services/CtaButton";
 import { services } from "@/services";
-import { site } from "@/content";
+import { site, whatsappLink } from "@/content";
 import { countries } from "@/locations";
 import { LegalLinks } from "@/components/LegalLinks";
 
@@ -101,6 +101,13 @@ export function ServiceChrome({ children }: { children: React.ReactNode }) {
                   {site.email}
                 </a>
               </li>
+              {site.whatsapp && (
+                <li>
+                  <a href={whatsappLink()} target="_blank" rel="noopener" className="focus-ring text-muted hover:text-accent">
+                    WhatsApp {site.whatsappDisplay}
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
         </div>
