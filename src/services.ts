@@ -134,6 +134,11 @@ export const services: Service[] = [
           "Your team makes contact. We review results with you and refine the targeting so each batch is better than the last. If you want help converting leads into booked calls, pair this with our sales funnel service.",
       },
       {
+        question: "How do HVAC companies get more leads?",
+        answer:
+          "Decide which work you want most, such as replacements, service calls or maintenance agreements, and target homeowners in the zip codes your techs can reach. Then respond to every enquiry within minutes, follow up with calls and texts, and plan campaigns before the summer and winter peaks instead of during them.",
+      },
+      {
         question: "What is the difference between lead generation and buying leads?",
         answer:
           "Buying leads from a marketplace usually means paying for homeowner requests that may also go to other contractors. Lead generation builds a pipeline around your own targeting: we define your ideal customer, source prospects that match, verify the contact details and score them so your team knows who to call first.",
@@ -162,6 +167,24 @@ export const services: Service[] = [
             "label": "How to follow up with contractor leads"
           }
         ]
+      },
+      {
+        heading: "HVAC lead generation: what to target by season and job type",
+        paragraphs: [
+          "HVAC demand follows the weather. Cooling calls rise with the first hot weeks and heating calls with the first cold snap, and a breakdown in either season is urgent for the homeowner. Planned replacements and new installs are different: the buyer compares quotes over days or weeks, and the job is worth far more than a repair.",
+          "So we build HVAC targeting around the work you want, not just the trade. We agree with you whether to focus on replacement and install projects, repair and service calls, or maintenance agreements, which zip codes your techs can reach, and whether you take commercial work. Scoring then puts the prospects closest to that profile at the top of your list.",
+        ],
+        bullets: [
+          "Replacement and install: the highest value jobs, with a longer decision, so fast follow-up and a clear quote process matter most.",
+          "Repair and service: urgent, so every lead needs a call within minutes or it goes to the next company.",
+          "Maintenance agreements: steady recurring work that keeps techs busy between peak seasons.",
+          "Shoulder seasons: spring and autumn are the time to fill the calendar with tune-ups and planned replacements before the rush.",
+        ],
+        links: [
+          { href: "/resources/speed-to-lead-contractors/", label: "Speed to lead: following up with HVAC leads" },
+          { href: "/services/meta-ads-management/", label: "Meta ads for HVAC companies" },
+          { href: "/services/sales-funnels/", label: "Follow-up sequences and CRM for service calls" },
+        ],
       },
       {
         "heading": "Exclusive vs shared contractor leads: what to check before you pay",

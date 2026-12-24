@@ -10,21 +10,28 @@ export const dynamic = "force-static";
 /** Date each page's content last changed. Update it when you edit a page;
  *  a build-time date would tell Google every page changes on every deploy. */
 const UPDATED = {
-  home: "2026-12-16",
+  home: "2026-12-23",
+  /** /services/ and /locations/ hub pages */
+  hubs: "2026-12-16",
   services: "2026-12-17",
   locations: "2026-12-17",
   cities: "2026-12-16",
   legal: "2026-12-16",
 };
 
+/** Service pages changed after UPDATED.services */
+const SERVICE_UPDATED: Record<string, string> = {
+  "lead-generation": "2026-12-24",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date(UPDATED.home);
+  const lastModified = new Date(UPDATED.hubs);
   return [
-    { url: `${SITE_URL}/`, lastModified, changeFrequency: "monthly", priority: 1 },
+    { url: `${SITE_URL}/`, lastModified: new Date(UPDATED.home), changeFrequency: "monthly", priority: 1 },
     { url: `${SITE_URL}/services/`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     ...services.map((s) => ({
       url: `${SITE_URL}/services/${s.slug}/`,
-      lastModified: new Date(UPDATED.services),
+      lastModified: new Date(SERVICE_UPDATED[s.slug] ?? UPDATED.services),
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

@@ -11,3 +11,6 @@
 | 2026-12-23 (evening) | /resources/meta-ads-creative-fatigue/ | 2 FAQs (definition, how to check in Ads Manager), Updated date | see git log |
 | 2026-12-23 (evening) | /resources/what-is-a-high-ticket-sales-funnel/ | Section "high-ticket sales funnel example" (illustrative), Updated date | see git log |
 | 2026-12-23 (evening) | guide template, sitemap | dateModified in BlogPosting schema, og modifiedTime, "Updated" line, sitemap lastmod | see git log |
+| 2026-12-24 (morning) | / and 3 guides | Verified live (200, titles, canonicals, schema incl. dateModified and FAQs, 33 links, no console errors, mobile and desktop); IndexNow sent for the guides and sitemap | none |
+| 2026-12-24 (morning) | /services/lead-generation/ | Section "HVAC lead generation: what to target by season and job type" with 3 internal links; FAQ "How do HVAC companies get more leads?" | see git log |
+| 2026-12-24 (morning) | sitemap | Bug fix: homepage lastmod 2026-12-23 (was 2026-12-16); lead-generation lastmod 2026-12-24 | see git log |

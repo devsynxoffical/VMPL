@@ -25,4 +25,4 @@ Full report: https://claude.ai/artifact/U7VTukGNUr1Kp2cmmVPFBr
 - [ ] NAP: owner to confirm the full street address and phone, then add to site and Organization + LocalBusiness schema.
 - [ ] "Crawled, currently not indexed" page: need the URL from Search Console.
 - [ ] Search Console access for this property (not in Windsor; Windsor reads paused on free plan).
-- [ ] Next content: HVAC lead generation section on /services/lead-generation/ (after 2026-12-24, 7-day rule).
+- [x] HVAC lead generation section on /services/lead-generation/ (2026-12-24). Page locked until 2026-12-31.
