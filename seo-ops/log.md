@@ -15,3 +15,4 @@
 | 2026-12-24 (morning) | /services/lead-generation/ | Section "HVAC lead generation: what to target by season and job type" with 3 internal links; FAQ "How do HVAC companies get more leads?" | see git log |
 | 2026-12-24 (morning) | sitemap | Bug fix: homepage lastmod 2026-12-23 (was 2026-12-16); lead-generation lastmod 2026-12-24 | see git log |
 | 2026-12-24 | site-wide (all 35 pages), schema contactPoint | Owner request: WhatsApp +1 (331) 284-3670 with greeting naming the company and website, in floating button, homepage contact card, menu, footers, /contact/, /impressum/ | see git log |
+| 2026-12-24 | /services/lead-generation/, WhatsApp site-wide | Verified live after Deploy (200, titles, canonicals, schema, 33 links, no console errors, mobile and desktop); IndexNow sent | none |
