@@ -291,6 +291,11 @@ export const services: Service[] = [
     ],
     faqs: [
       {
+        question: "What is a lead generation funnel?",
+        answer:
+          "A lead generation funnel turns ad clicks into contact details your team can follow up: an ad, a short landing page or instant form, a thank-you step and an instant text or email. It suits service businesses that quote by phone or visit, because the goal is a fast conversation, not an online purchase.",
+      },
+      {
         question: "What is a high-ticket funnel?",
         answer:
           "A funnel designed for offers where the sale usually happens on a call. Instead of a checkout, the goal is a qualified, booked appointment, followed by reminders and follow-up that make sure the prospect shows up.",
@@ -345,6 +350,23 @@ export const services: Service[] = [
             "label": "Lead generation for contractors"
           }
         ]
+      },
+      {
+        heading: "Lead generation funnel or booked call funnel: which does your business need?",
+        paragraphs: [
+          "Service businesses usually need one of two funnel types. A lead generation funnel collects a name, phone number and a few details, then your team calls back to quote or book a visit. A booked call funnel lets the prospect pick a time on your calendar straight away, after a short application that checks they are a fit.",
+          "The right choice depends on how you sell. If every job needs a site visit or a custom quote, a lead generation funnel with fast follow-up is usually simpler. If you sell a consultation, a programme or a larger project that closes on a call, a booked call funnel saves your team from chasing people who were never going to buy.",
+        ],
+        bullets: [
+          "Lead generation funnel: more enquiries, lower friction, needs a team that responds within minutes.",
+          "Booked call funnel: fewer but better prepared prospects, reminders to cut no-shows, works well when calls are your main sales step.",
+          "Both: every contact lands in your CRM with an owner and a follow-up sequence for people who do not book.",
+        ],
+        links: [
+          { href: "/services/meta-ads-management/", label: "Meta ads that feed your funnel" },
+          { href: "/resources/what-is-a-high-ticket-sales-funnel/", label: "How a booked call funnel works" },
+          { href: "/resources/sms-email-marketing-consent-by-country/", label: "SMS and email consent for funnel forms" },
+        ],
       }
     ],
     related: ["meta-ads-management", "ad-creative"],
@@ -585,6 +607,11 @@ export const services: Service[] = [
     ],
     faqs: [
       {
+        question: "How can I see what Facebook ads my competitors are running?",
+        answer:
+          "Use the Meta Ad Library. It is free and shows the active ads of any Facebook or Instagram page, with the images, videos and copy they are running. Look for ads that have stayed live for weeks, because advertisers usually keep spending on ads that work, then test your own angle rather than copying them.",
+      },
+      {
         question: "What kinds of creative do you produce?",
         answer:
           "Performance-focused video ads, including AI-powered video, plus static images and carousels for Facebook, Instagram, Reels and Stories.",
@@ -629,6 +656,25 @@ export const services: Service[] = [
             "label": "How to spot creative fatigue"
           }
         ]
+      },
+      {
+        heading: "Facebook ad creative examples and ideas for service businesses",
+        paragraphs: [
+          "Most strong ads for service businesses fall into a handful of formats. These are the ones we test first, because each one answers a question the buyer already has. They are examples of formats, not client results.",
+        ],
+        bullets: [
+          "Before and after: the finished job next to the starting point, with one line on what changed.",
+          "Owner to camera: the founder or a lead tech explains in 20 to 30 seconds who the service is for and what happens next.",
+          "Customer review: a real review shown on screen or read aloud, with the customer's permission.",
+          "Process walkthrough: a short timelapse or step by step clip of the job, so the buyer knows what to expect.",
+          "Common question or myth: one question buyers ask on every call, answered plainly.",
+          "Seasonal reminder: a timely prompt, such as a tune-up before summer or a roof check after storm season, with a clear offer.",
+        ],
+        links: [
+          { href: "/services/meta-ads-management/", label: "How we test creative in Meta ads" },
+          { href: "/resources/meta-ads-creative-fatigue/", label: "When to replace a winning ad" },
+          { href: "/services/sales-funnels/", label: "Landing pages that match the ad" },
+        ],
       },
       {
         "heading": "Why ads need fresh creative on a schedule",

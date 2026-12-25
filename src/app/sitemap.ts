@@ -23,6 +23,8 @@ const UPDATED = {
 const SERVICE_UPDATED: Record<string, string> = {
   "lead-generation": "2026-12-24",
   "meta-ads-management": "2026-12-25",
+  "sales-funnels": "2026-12-25",
+  "ad-creative": "2026-12-25",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

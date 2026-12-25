@@ -182,7 +182,8 @@ export const articles: Article[] = [
       "A plain-English comparison of TCPA, CAN-SPAM, CASL, PECR, GDPR, the Spam Act and the UAE PDPL, with what each means for your funnel forms and follow-up.",
     category: "Compliance",
     datePublished: "2026-12-11",
-    readingMinutes: 7,
+    dateModified: "2026-12-25",
+    readingMinutes: 8,
     sections: [
       {
         heading: "Do you need consent to send marketing emails and texts?",
@@ -235,6 +236,26 @@ export const articles: Article[] = [
         ],
       },
       {
+        heading: "TCPA text message consent requirements: what a valid SMS opt-in includes",
+        paragraphs: [
+          "For marketing texts in the US, prior express written consent under the TCPA is a written agreement, which can be signed electronically, such as a checked box on a web form. To count, it needs a few specific parts:",
+        ],
+        bullets: [
+          "It clearly authorizes your business, by name, to send marketing texts, including automated ones.",
+          "It covers the specific phone number the person enters.",
+          "It says plainly that agreeing is not a condition of buying anything.",
+          "It is collected with an unticked checkbox or a similar active step, kept separate from accepting your terms.",
+          "You keep a record: date and time, the page, the exact wording shown and the number entered.",
+        ],
+      },
+      {
+        heading: "What does a TCPA consent example look like?",
+        paragraphs: [
+          "Here is an example of the kind of wording many businesses place next to an unticked SMS checkbox. It is an illustration only, so have a US lawyer adapt it to your business: \"I agree to receive marketing text messages from [Business name] at the phone number provided, including messages sent by automated technology. Consent is not a condition of purchase. Message frequency varies. Message and data rates may apply. Reply STOP to opt out or HELP for help.\"",
+          "Opting out must be easy. Under FCC rules in effect since April 2025, people can revoke consent by any reasonable means, such as replying STOP, quit or cancel, and you must honour the request within 10 business days. Most texting platforms process STOP replies automatically, but check that other replies and requests made by phone or email reach your opt-out list too.",
+        ],
+      },
+      {
         heading: "What does this mean for your funnel and opt-in forms?",
         paragraphs: [
           "If you market across several of these countries, the simplest approach is to build to the strictest standard you face and relax only where you are sure it is allowed. For most funnels, that means:",
@@ -255,6 +276,11 @@ export const articles: Article[] = [
         question: "Is double opt-in required by law?",
         answer:
           "Few laws name double opt-in directly. In Germany it is the accepted way to prove consent and is effectively standard practice. Elsewhere it is not usually mandatory, but it is a strong way to show valid consent and keep lists clean.",
+      },
+      {
+        question: "How quickly do you have to stop texting someone who opts out?",
+        answer:
+          "Under the FCC's TCPA rules, a request to stop must be honoured within 10 business days, and it can come by any reasonable means, not only a STOP reply. In practice, stop marketing texts straight away: most platforms do this automatically for STOP, and a one-off confirmation text is generally allowed.",
       },
       {
         question: "Can I text a lead who filled in my form in the US?",

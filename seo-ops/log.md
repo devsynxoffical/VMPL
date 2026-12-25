@@ -18,3 +18,6 @@
 | 2026-12-24 | /services/lead-generation/, WhatsApp site-wide | Verified live after Deploy (200, titles, canonicals, schema, 33 links, no console errors, mobile and desktop); IndexNow sent | none |
 | 2026-12-24 (evening) | all 33 sitemap URLs | Live health check, all pass; no edits | none |
 | 2026-12-25 (morning) | /services/meta-ads-management/ | Section "Instant forms or a landing page: how should Meta ads capture leads?" with 3 internal links; FAQ "What is the Meta Conversions API and do I need it?"; sitemap lastmod | see git log |
+| 2026-12-25 (owner request) | /services/sales-funnels/ | Section "Lead generation funnel or booked call funnel" with 3 internal links; FAQ "What is a lead generation funnel?" | see git log |
+| 2026-12-25 (owner request) | /services/ad-creative/ | Section "Facebook ad creative examples and ideas for service businesses" with 3 internal links; FAQ on Meta Ad Library | see git log |
+| 2026-12-25 (owner request) | /resources/sms-email-marketing-consent-by-country/ | Sections on TCPA SMS consent requirements and a consent example; FAQ on opt-out timing; Updated date | see git log |
