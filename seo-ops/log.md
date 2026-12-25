@@ -21,3 +21,4 @@
 | 2026-12-25 (owner request) | /services/sales-funnels/ | Section "Lead generation funnel or booked call funnel" with 3 internal links; FAQ "What is a lead generation funnel?" | see git log |
 | 2026-12-25 (owner request) | /services/ad-creative/ | Section "Facebook ad creative examples and ideas for service businesses" with 3 internal links; FAQ on Meta Ad Library | see git log |
 | 2026-12-25 (owner request) | /resources/sms-email-marketing-consent-by-country/ | Sections on TCPA SMS consent requirements and a consent example; FAQ on opt-out timing; Updated date | see git log |
+| 2026-12-25 (evening) | 4 pages from today | Verified live, IndexNow sent; no edits | none |
