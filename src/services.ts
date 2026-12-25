@@ -427,6 +427,11 @@ export const services: Service[] = [
     ],
     faqs: [
       {
+        question: "What is the Meta Conversions API and do I need it?",
+        answer:
+          "The Conversions API sends events such as leads and purchases from your server or CRM to Meta, alongside the browser Pixel. It still reports conversions when a browser blocks the Pixel, which gives Meta better data to optimise your ads. For most accounts spending regularly on lead or sales campaigns, we recommend setting it up.",
+      },
+      {
         question: "Do you create the ads as well as run them?",
         answer:
           "Yes. Creative and buying run together. Our creative brand, Million Dollar Media, produces the ads, and Scale With Ads tests and scales them.",
@@ -475,6 +480,23 @@ export const services: Service[] = [
             "label": "Speed to lead for contractors"
           }
         ]
+      },
+      {
+        heading: "Instant forms or a landing page: how should Meta ads capture leads?",
+        paragraphs: [
+          "Meta lets people send their details in two main ways. Instant forms open inside Facebook or Instagram and fill in the name, email and phone number from the person's profile, so they are quick to complete. A landing page takes people to your own website, where you control the whole message and can ask more questions before they book.",
+          "Neither is better for everyone. We choose based on how much qualifying your sales team needs and how fast they can respond, and we often test both against each other with the same creative.",
+        ],
+        bullets: [
+          "Instant forms: more leads at a lower cost per lead, but more of them need checking, so fast follow-up matters. Meta's higher intent form type adds a review step that can cut accidental submissions.",
+          "Landing page: fewer, better qualified leads, room for reviews and photos of your work, and tracking you own. Needs a page that loads fast on mobile.",
+          "Either way: every lead goes straight into your CRM with an instant text or email, so nobody waits for a call back.",
+        ],
+        links: [
+          { href: "/services/sales-funnels/", label: "Landing pages and CRM follow-up" },
+          { href: "/services/ad-creative/", label: "Ad creative for lead ads" },
+          { href: "/resources/what-is-a-high-ticket-sales-funnel/", label: "How an application funnel qualifies leads" },
+        ],
       },
       {
         "heading": "What does Meta ads management cost?",

@@ -22,6 +22,7 @@ const UPDATED = {
 /** Service pages changed after UPDATED.services */
 const SERVICE_UPDATED: Record<string, string> = {
   "lead-generation": "2026-12-24",
+  "meta-ads-management": "2026-12-25",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

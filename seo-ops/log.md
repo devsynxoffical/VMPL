@@ -17,3 +17,4 @@
 | 2026-12-24 | site-wide (all 35 pages), schema contactPoint | Owner request: WhatsApp +1 (331) 284-3670 with greeting naming the company and website, in floating button, homepage contact card, menu, footers, /contact/, /impressum/ | see git log |
 | 2026-12-24 | /services/lead-generation/, WhatsApp site-wide | Verified live after Deploy (200, titles, canonicals, schema, 33 links, no console errors, mobile and desktop); IndexNow sent | none |
 | 2026-12-24 (evening) | all 33 sitemap URLs | Live health check, all pass; no edits | none |
+| 2026-12-25 (morning) | /services/meta-ads-management/ | Section "Instant forms or a landing page: how should Meta ads capture leads?" with 3 internal links; FAQ "What is the Meta Conversions API and do I need it?"; sitemap lastmod | see git log |
