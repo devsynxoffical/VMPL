@@ -24,3 +24,4 @@
 | 2026-12-25 (evening) | 4 pages from today | Verified live, IndexNow sent; no edits | none |
 | 2026-12-26 (morning) | /resources/facebook-ads-for-roofing-companies/ (new) | New buyer-keyword guide "facebook ads for roofing companies" (8 sections, 4 FAQs) | see git log |
 | 2026-12-26 (morning) | /services/meta-ads-management/, /services/lead-generation/, /services/ad-creative/ | Internal links to the new roofing guide (links only) | see git log |
+| 2026-12-26 (evening) | roofing guide + 3 service pages | Verified live, IndexNow sent; no edits | none |
