@@ -22,3 +22,5 @@
 | 2026-12-25 (owner request) | /services/ad-creative/ | Section "Facebook ad creative examples and ideas for service businesses" with 3 internal links; FAQ on Meta Ad Library | see git log |
 | 2026-12-25 (owner request) | /resources/sms-email-marketing-consent-by-country/ | Sections on TCPA SMS consent requirements and a consent example; FAQ on opt-out timing; Updated date | see git log |
 | 2026-12-25 (evening) | 4 pages from today | Verified live, IndexNow sent; no edits | none |
+| 2026-12-26 (morning) | /resources/facebook-ads-for-roofing-companies/ (new) | New buyer-keyword guide "facebook ads for roofing companies" (8 sections, 4 FAQs) | see git log |
+| 2026-12-26 (morning) | /services/meta-ads-management/, /services/lead-generation/, /services/ad-creative/ | Internal links to the new roofing guide (links only) | see git log |

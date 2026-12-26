@@ -20,6 +20,7 @@ Full report: https://claude.ai/artifact/U7VTukGNUr1Kp2cmmVPFBr
 | /resources/meta-ads-creative-fatigue/ | creative fatigue meta ads |
 | /resources/what-is-a-high-ticket-sales-funnel/ | high ticket sales funnel |
 | /resources/sms-email-marketing-consent-by-country/ | sms marketing consent |
+| /resources/facebook-ads-for-roofing-companies/ | facebook ads for roofing companies |
 
 ## Open actions
 - [ ] NAP: owner to confirm the full street address and phone, then add to site and Organization + LocalBusiness schema.

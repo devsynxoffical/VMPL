@@ -165,6 +165,10 @@ export const services: Service[] = [
           {
             "href": "/resources/speed-to-lead-contractors/",
             "label": "How to follow up with contractor leads"
+          },
+          {
+            "href": "/resources/facebook-ads-for-roofing-companies/",
+            "label": "Facebook ads for roofing companies"
           }
         ]
       },
@@ -498,6 +502,10 @@ export const services: Service[] = [
             "label": "Why Meta ads stop working (creative fatigue)"
           },
           {
+            "href": "/resources/facebook-ads-for-roofing-companies/",
+            "label": "Facebook ads for roofing companies"
+          },
+          {
             "href": "/resources/speed-to-lead-contractors/",
             "label": "Speed to lead for contractors"
           }
@@ -673,6 +681,7 @@ export const services: Service[] = [
         links: [
           { href: "/services/meta-ads-management/", label: "How we test creative in Meta ads" },
           { href: "/resources/meta-ads-creative-fatigue/", label: "When to replace a winning ad" },
+          { href: "/resources/facebook-ads-for-roofing-companies/", label: "Roofing ad examples" },
           { href: "/services/sales-funnels/", label: "Landing pages that match the ad" },
         ],
       },

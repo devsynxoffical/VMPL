@@ -30,6 +30,119 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "facebook-ads-for-roofing-companies",
+    title: "Facebook Ads for Roofing Companies: Targeting, Ad Examples and Follow-Up",
+    metaTitle: "Facebook Ads for Roofing Companies | Vaishali Media",
+    metaDescription:
+      "How roofing companies can use Facebook and Instagram ads: targeting by service area and storm season, roofing ad examples, lead forms and fast follow-up.",
+    excerpt:
+      "A practical guide to running Facebook and Instagram ads for a roofing company: who to target, which ads to run, how to capture leads and what to do once they come in.",
+    category: "Paid Ads",
+    datePublished: "2026-12-26",
+    readingMinutes: 6,
+    sections: [
+      {
+        heading: "How should roofing companies use Facebook ads?",
+        paragraphs: [
+          "Target homeowners within the area your crews actually cover, show real roofs you have finished, and make one clear offer, such as a free roof inspection or estimate. Capture the lead with a short form, then call within minutes. Raise spend when weather drives demand and keep a steady base the rest of the year.",
+          "The rest of this guide explains each part, with the ad formats and follow-up that tend to matter most for roofers.",
+        ],
+      },
+      {
+        heading: "Do Facebook ads work for roofing companies?",
+        paragraphs: [
+          "They can, but they work differently from search ads. Someone searching for a roofer on Google already has a problem. On Facebook and Instagram you reach homeowners in your area before they start comparing companies, so the ad has to make them think about their roof and give them an easy next step.",
+          "That makes Facebook ads strongest for inspections, replacements on older roofs, and staying top of mind before and after storms. They tend to disappoint when targeting is too wide, the ads use stock photos, the form asks for too much, or nobody calls the lead back quickly.",
+        ],
+      },
+      {
+        heading: "Who should roofing ads target?",
+        paragraphs: [
+          "Start with geography, not interests. Set a radius or a list of zip codes that matches the area your crews can serve profitably, and exclude areas you do not want to drive to. Homeowners in that area are your audience; Meta's delivery system will find the people most likely to respond as the campaign gathers data.",
+        ],
+        bullets: [
+          "Residential replacement: the whole service area, with ads focused on roof age, visible wear and the inspection offer.",
+          "Storm response: the zip codes hit by hail or high winds, as soon as it is safe and you have crew capacity.",
+          "Commercial roofing: usually a separate campaign with its own creative, because the decision maker and the job are different.",
+          "Retargeting: people who watched your videos, visited your site or opened your form without sending it.",
+        ],
+      },
+      {
+        heading: "What are good Facebook ad examples for roofers?",
+        paragraphs: [
+          "The ads that work best for roofers show real work and real people. These formats are worth testing first; they are examples of formats, not results from a specific campaign.",
+        ],
+        bullets: [
+          "Before and after: drone or ladder shots of the old roof next to the finished one, with one line about the job.",
+          "Owner or project manager to camera: 20 to 30 seconds on who you are, the area you serve and what happens during a free inspection.",
+          "Inspection walkthrough: what your inspector checks, filmed on a real roof, so the homeowner knows what they are booking.",
+          "Customer review: a real review shown on screen, with the customer's permission.",
+          "Warning signs: a short list of things homeowners can see from the ground, such as missing shingles or granules in the gutters.",
+          "Seasonal reminder: a pre-winter or post-storm check, with a clear call to book.",
+        ],
+      },
+      {
+        heading: "Which roofing advertising ideas suit storm season?",
+        paragraphs: [
+          "Weather drives a large share of roofing demand, so plan campaigns before the season rather than during it. Have storm creative, a landing page or form and a follow-up sequence ready in advance, then switch them on for the affected zip codes when there is real damage in your area.",
+          "Keep storm ads honest and helpful: explain what to look for, offer an inspection, and avoid pressure or scare tactics. Many homeowners are wary of storm chasers, so showing your local address, your crew and reviews from nearby customers builds trust.",
+        ],
+      },
+      {
+        heading: "Should roofing leads come from instant forms or a landing page?",
+        paragraphs: [
+          "Meta's instant forms open inside Facebook or Instagram and fill in contact details from the person's profile. They usually bring more leads at a lower cost per lead, but more of them need qualifying. A landing page on your site brings fewer leads who have read more about you first, and gives you room for photos, reviews and a clear explanation of your process.",
+          "Many roofers start with an instant form with two or three qualifying questions, such as address, roof age and whether there is active damage, and test a landing page against it. Whichever you use, send every lead to your CRM straight away.",
+        ],
+      },
+      {
+        heading: "How fast should a roofer follow up on Facebook leads?",
+        paragraphs: [
+          "Within minutes during working hours. A homeowner who fills in a form after a storm is often contacting several companies, and the first one to have a useful conversation usually books the inspection. Set up an instant text and email confirming the request, a notification to the person who calls, and a short sequence of calls and texts for leads who do not answer.",
+          "Texting leads in the US needs the right consent on the form. Use a separate, unticked SMS checkbox with clear wording, and keep a record of it.",
+        ],
+      },
+      {
+        heading: "What mistakes should roofing companies avoid with Facebook ads?",
+        paragraphs: [
+          "Most problems come from a few repeated mistakes:",
+        ],
+        bullets: [
+          "Targeting a whole state or metro area when the crews only cover part of it.",
+          "Running stock photos instead of your own roofs, trucks and team.",
+          "Asking for too much in the form, or too little to tell a real lead from a curious one.",
+          "Letting leads sit for hours or days before the first call.",
+          "Running the same ads for months until people stop noticing them.",
+          "Promising to cover or waive insurance deductibles. Several states restrict this, so check the rules where you work before making any insurance-related offer.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Are Facebook ads or Google ads better for roofers?",
+        answer:
+          "They do different jobs. Google search ads reach people already looking for a roofer, so leads are often more urgent. Facebook and Instagram ads reach homeowners before they search, which helps with inspections, replacements and staying known in your area. Many roofing companies use both and compare cost per booked inspection.",
+      },
+      {
+        question: "What should a roofing ad offer?",
+        answer:
+          "One clear, low-risk next step, such as a free roof inspection or a free estimate, with the area you serve named in the ad. Keep the offer honest and specific, and avoid promises about insurance payouts or deductibles.",
+      },
+      {
+        question: "How do I know if my roofing ads are working?",
+        answer:
+          "Track the full path, not only cost per lead: how many leads you reached, how many inspections were booked, how many quotes were sent and how many jobs were won, split by campaign and ad. That shows which ads bring paying customers rather than just cheap form fills.",
+      },
+      {
+        question: "Can I target homeowners after a hail storm?",
+        answer:
+          "You can target the zip codes affected by a storm using location targeting, and show storm-specific ads there. Keep the message helpful, make sure you have crew capacity before you launch, and follow your state's rules on door-to-door and insurance-related offers.",
+      },
+    ],
+    relatedServices: ["meta-ads-management", "ad-creative", "lead-generation"],
+    relatedLocations: ["united-states"],
+  },
+  {
     slug: "speed-to-lead-contractors",
     title: "How Contractors Should Follow Up With New Leads: A Speed-to-Lead Playbook",
     metaTitle: "Speed to Lead: Contractor Follow-Up Guide | Vaishali Media",
