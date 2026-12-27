@@ -21,6 +21,7 @@ Full report: https://claude.ai/artifact/U7VTukGNUr1Kp2cmmVPFBr
 | /resources/what-is-a-high-ticket-sales-funnel/ | high ticket sales funnel |
 | /resources/sms-email-marketing-consent-by-country/ | sms marketing consent |
 | /resources/facebook-ads-for-roofing-companies/ | facebook ads for roofing companies |
+| /resources/facebook-ads-for-hvac-companies/ | facebook ads for hvac companies |
 
 ## Open actions
 - [ ] NAP: owner to confirm the full street address and phone, then add to site and Organization + LocalBusiness schema.

@@ -188,6 +188,7 @@ export const services: Service[] = [
           { href: "/resources/speed-to-lead-contractors/", label: "Speed to lead: following up with HVAC leads" },
           { href: "/services/meta-ads-management/", label: "Meta ads for HVAC companies" },
           { href: "/services/sales-funnels/", label: "Follow-up sequences and CRM for service calls" },
+          { href: "/resources/facebook-ads-for-hvac-companies/", label: "Facebook ads for HVAC companies" },
         ],
       },
       {
@@ -506,6 +507,10 @@ export const services: Service[] = [
             "label": "Facebook ads for roofing companies"
           },
           {
+            "href": "/resources/facebook-ads-for-hvac-companies/",
+            "label": "Facebook ads for HVAC companies"
+          },
+          {
             "href": "/resources/speed-to-lead-contractors/",
             "label": "Speed to lead for contractors"
           }
@@ -682,6 +687,7 @@ export const services: Service[] = [
           { href: "/services/meta-ads-management/", label: "How we test creative in Meta ads" },
           { href: "/resources/meta-ads-creative-fatigue/", label: "When to replace a winning ad" },
           { href: "/resources/facebook-ads-for-roofing-companies/", label: "Roofing ad examples" },
+          { href: "/resources/facebook-ads-for-hvac-companies/", label: "HVAC ad examples" },
           { href: "/services/sales-funnels/", label: "Landing pages that match the ad" },
         ],
       },

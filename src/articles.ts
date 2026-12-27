@@ -30,6 +30,107 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "facebook-ads-for-hvac-companies",
+    title: "Facebook Ads for HVAC Companies: A Campaign Plan for Every Season",
+    metaTitle: "Facebook Ads for HVAC Companies | Vaishali Media",
+    metaDescription:
+      "How HVAC companies can use Facebook and Instagram ads for installs, maintenance plans and repairs, with a season-by-season campaign plan and ad examples.",
+    excerpt:
+      "How to plan Facebook and Instagram ads around the HVAC year: which jobs to advertise, when to advertise them and which ads to run.",
+    category: "Paid Ads",
+    datePublished: "2026-12-27",
+    readingMinutes: 5,
+    sections: [
+      {
+        heading: "How should HVAC companies use Facebook ads?",
+        paragraphs: [
+          "Use Facebook and Instagram ads to sell the work people can plan: system replacements, new installs and maintenance agreements. Run them before the busy seasons, when homeowners still have time to compare, and target only the area your techs cover. Leave urgent repair demand mainly to search and calls, and follow up every lead within minutes.",
+        ],
+      },
+      {
+        heading: "Which HVAC jobs suit Facebook ads?",
+        paragraphs: [
+          "HVAC work falls into three groups, and Facebook suits them differently. The difference matters because it decides your offer, your ads and your budget split.",
+        ],
+        bullets: [
+          "Install and replacement: the best fit. The job is large, the homeowner takes days or weeks to decide, and an ad can start that decision early with an offer such as a free in-home estimate.",
+          "Maintenance agreements: a strong fit. A tune-up or membership offer gives people a low-risk reason to try you, and members become your future replacement customers.",
+          "Emergency repair: a weaker fit. Someone with no heat at night searches and calls; they rarely wait for a Facebook ad. Use Facebook here mainly to stay known, and let search and your phone line catch the urgent calls.",
+        ],
+      },
+      {
+        heading: "What should an HVAC Facebook ads calendar look like?",
+        paragraphs: [
+          "Plan campaigns around the weather in your area rather than the calendar month. The pattern below fits most US markets with a hot summer and a cold winter; adjust the timing for your climate.",
+        ],
+        bullets: [
+          "Late winter to spring: cooling tune-ups and maintenance agreement sign-ups before the first heat, plus replacement offers for older systems.",
+          "Early summer: replacement and install campaigns while homeowners notice weak cooling but are not yet in an emergency.",
+          "Peak summer: lower spend on prospecting if your crews are fully booked, and keep retargeting and review-based ads running.",
+          "Autumn: heating tune-ups, furnace and heat pump checks, and maintenance renewals before the cold.",
+          "Peak winter: the same approach as peak summer, then plan the spring campaigns early.",
+        ],
+      },
+      {
+        heading: "What are good HVAC Facebook ad examples?",
+        paragraphs: [
+          "The best HVAC ads are specific and show your own people. These are formats worth testing, not results from a particular campaign:",
+        ],
+        bullets: [
+          "Tech walkthrough: a technician explains in 20 to 30 seconds what a tune-up includes, filmed on a real job.",
+          "Old versus new: the old unit beside the newly installed system, with one line on the difference for the homeowner.",
+          "Membership explainer: what members get each year, shown simply, with a clear sign-up step.",
+          "Warning signs: short clips on signs a system needs attention, such as uneven temperatures or strange noises.",
+          "Owner introduction: who you are, the area you serve and how quickly you respond.",
+          "Customer review: a real review on screen, with the customer's permission.",
+        ],
+      },
+      {
+        heading: "Can HVAC ads promote financing offers?",
+        paragraphs: [
+          "Yes, but with care. Ads that promote credit or financing may need to run under Meta's special ad category for financial products and services, which limits options such as detailed targeting by age or zip code. Check the category before you launch, and make sure any financing terms you mention match what your lender actually offers.",
+          "A simple alternative is to keep financing off the ad and mention it on the landing page or in the sales conversation, where you can explain the terms properly.",
+        ],
+      },
+      {
+        heading: "How should commercial HVAC companies use Facebook ads?",
+        paragraphs: [
+          "Commercial HVAC is a different sale: the buyer is a facility manager, property manager or business owner, and the decision often involves several people. Facebook can help with awareness among local business owners and with retargeting people who visited your commercial pages, but direct outreach and lead lists usually carry more of the work. Keep commercial campaigns separate from residential ones, with their own creative and offer.",
+        ],
+      },
+      {
+        heading: "How do you measure whether HVAC ads are working?",
+        paragraphs: [
+          "Cost per lead alone hides the real picture, because a cheap tune-up lead and a replacement estimate are worth very different amounts. Track each campaign through to booked appointments, sold jobs and new maintenance agreements, and compare campaigns on cost per booked appointment and revenue from the jobs they produced.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Do Facebook ads work for HVAC companies?",
+        answer:
+          "They tend to work best for planned work: replacements, new installs and maintenance agreements, advertised before the busy seasons to homeowners in your service area. They are weaker for emergency repairs, which people usually find by searching and calling. Results depend on local targeting, real creative and fast follow-up.",
+      },
+      {
+        question: "What is a good offer for an HVAC Facebook ad?",
+        answer:
+          "A low-risk first step that leads to bigger work, such as a seasonal tune-up, a maintenance agreement sign-up or a free in-home replacement estimate. Name the area you serve and keep the terms clear. Avoid offers you cannot fulfil when your crews are fully booked.",
+      },
+      {
+        question: "Should HVAC companies run ads all year?",
+        answer:
+          "Most keep a steady base of ads running all year so people remember them, and raise spend before the cooling and heating seasons. During peak weeks, when crews are fully booked, many reduce prospecting and keep retargeting and review ads running.",
+      },
+      {
+        question: "How do I get HVAC install leads from Facebook?",
+        answer:
+          "Target homeowners in your service area with replacement-focused ads, such as old versus new system clips, and offer a free in-home estimate. Use a short form with a question about the age of the current system, call every lead within minutes and track which campaigns lead to sold installs.",
+      },
+    ],
+    relatedServices: ["meta-ads-management", "lead-generation", "ad-creative"],
+    relatedLocations: ["united-states"],
+  },
+  {
     slug: "facebook-ads-for-roofing-companies",
     title: "Facebook Ads for Roofing Companies: Targeting, Ad Examples and Follow-Up",
     metaTitle: "Facebook Ads for Roofing Companies | Vaishali Media",
