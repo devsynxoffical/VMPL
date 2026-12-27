@@ -27,3 +27,4 @@
 | 2026-12-26 (evening) | roofing guide + 3 service pages | Verified live, IndexNow sent; no edits | none |
 | 2026-12-27 (morning) | /resources/facebook-ads-for-hvac-companies/ (new) | New buyer-keyword guide "facebook ads for hvac companies" (7 sections, 4 FAQs), structured around HVAC job types and a seasonal calendar | see git log |
 | 2026-12-27 (morning) | /services/lead-generation/, /services/meta-ads-management/, /services/ad-creative/ | Internal links to the HVAC guide (links only) | see git log |
+| 2026-12-27 (evening) | HVAC guide + 3 service pages | Verified live, IndexNow sent; no edits | none |
