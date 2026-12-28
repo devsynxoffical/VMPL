@@ -29,3 +29,4 @@
 | 2026-12-27 (morning) | /services/lead-generation/, /services/meta-ads-management/, /services/ad-creative/ | Internal links to the HVAC guide (links only) | see git log |
 | 2026-12-27 (evening) | HVAC guide + 3 service pages | Verified live, IndexNow sent; no edits | none |
 | 2026-12-28 (morning) | none | No positions available (no Search Console); no new page to avoid templated trade pages; no edits | none |
+| 2026-12-28 | data check | OpenSEO (second account) ranked keywords for vaishalimediaproductionsllc.com: 0 keywords in the US and India top 100 (DataForSEO). Windsor: Search Console and GA4 cannot be added on the Free plan (1 account allowed, 9 connected) | none |
