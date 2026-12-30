@@ -36,3 +36,4 @@
 | 2026-12-30 (morning) | /resources/speed-to-lead-contractors/ | Research section (HBR 2011) + FAQ | see git log |
 | 2026-12-30 (morning) | /resources/meta-ads-creative-fatigue/ | Fix-ad-fatigue checklist + FAQ | see git log |
 | 2026-12-30 (morning) | /resources/what-is-a-high-ticket-sales-funnel/ | High-ticket offer meaning and examples + financing FAQ | see git log |
+| 2026-12-30 | 3 guides | Verified live (mobile, desktop), IndexNow 200; brand search US: #1 for Vaishali Media Productions LLC (OpenSEO SERP) | none |
