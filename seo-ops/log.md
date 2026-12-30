@@ -33,3 +33,6 @@
 | 2026-12-28 (evening) | none | No Search Console yet; pages locked; no edits | none |
 | 2026-12-29 (morning) | none | No Search Console; all pages locked; no edits | none |
 | 2026-12-29 (evening) | none | No Search Console; pages locked; no edits | none |
+| 2026-12-30 (morning) | /resources/speed-to-lead-contractors/ | Research section (HBR 2011) + FAQ | see git log |
+| 2026-12-30 (morning) | /resources/meta-ads-creative-fatigue/ | Fix-ad-fatigue checklist + FAQ | see git log |
+| 2026-12-30 (morning) | /resources/what-is-a-high-ticket-sales-funnel/ | High-ticket offer meaning and examples + financing FAQ | see git log |

@@ -253,8 +253,8 @@ export const articles: Article[] = [
       "A practical follow-up system for contractors and home-service businesses: how fast to respond, what cadence to run, how to score leads and which CRM stages to use.",
     category: "Lead Generation",
     datePublished: "2026-12-11",
-    dateModified: "2026-12-23",
-    readingMinutes: 8,
+    dateModified: "2026-12-30",
+    readingMinutes: 9,
     sections: [
       {
         heading: "How should contractors follow up with new leads?",
@@ -268,6 +268,14 @@ export const articles: Article[] = [
         paragraphs: [
           "Speed to lead is the time between a prospect raising their hand (a form fill, a call, a message) and the first real attempt by your business to talk to them. For contractors it matters more than in most industries, because homeowners with a leaking roof, a broken AC unit or a kitchen project usually ask several companies at once. The first company to have a useful conversation sets the frame: they ask the questions, book the estimate and become the benchmark the others are compared against.",
           "Interest also fades fast. The person who filled in your form at lunch is thinking about it at lunch. By the evening they are cooking dinner and dealing with the kids, and your callback is an interruption from a number they do not recognise. Responding while the need is front of mind is the cheapest conversion improvement most contractors can make, because it costs nothing in ad spend.",
+        ],
+      },
+      {
+        heading: "What does the speed to lead research say?",
+        paragraphs: [
+          "The study most people mean by the Harvard speed to lead study is \"The Short Life of Online Sales Leads\" by James Oldroyd, Kristina McElheran and David Elkington, published in Harvard Business Review in March 2011. The researchers sent web enquiries to 2,241 US companies and timed the replies.",
+          "Only 37% of the companies answered within an hour, 24% took more than 24 hours and 23% never answered at all. In the authors' related analysis of lead data, firms that contacted a lead within an hour were about seven times as likely to qualify it as firms that waited longer, and over 60 times as likely as firms that waited 24 hours or more.",
+          "The study is from 2011 and covers many industries, not contractors only, so treat the exact multiples as a guide rather than a promise. The direction is clear, though: the first business to reply usually has the best chance of booking the job. You will often see a five-minute rule quoted alongside this study; that figure does not come from the HBR article itself.",
         ],
       },
       {
@@ -381,6 +389,11 @@ export const articles: Article[] = [
         question: "Do I need a CRM to follow up with leads?",
         answer:
           "Once more than one person handles leads, or you get more than a handful a week, yes. A CRM keeps every lead in one place, shows who owns it and what happened last, and lets you automate the first response and reminders so nothing depends on memory.",
+      },
+      {
+        question: "What is the Harvard speed to lead study?",
+        answer:
+          "It is \"The Short Life of Online Sales Leads\", published in Harvard Business Review in March 2011. The authors tested 2,241 US companies and found that only 37% replied to a web enquiry within an hour. Their analysis showed firms that replied within an hour were about seven times as likely to qualify the lead as those that waited longer.",
       },
     ],
     relatedServices: ["lead-generation", "sales-funnels"],
@@ -532,8 +545,8 @@ export const articles: Article[] = [
       "Why winning Facebook and Instagram ads stop working, how to read the signs in frequency, CTR, CPM and CPA, and how to keep fresh creative coming.",
     category: "Paid Ads",
     datePublished: "2026-12-11",
-    dateModified: "2026-12-23",
-    readingMinutes: 6,
+    dateModified: "2026-12-30",
+    readingMinutes: 8,
     sections: [
       {
         heading: "What is creative fatigue on Facebook and Instagram ads?",
@@ -594,6 +607,22 @@ export const articles: Article[] = [
         ],
       },
       {
+        heading: "How do you fix ad fatigue on Facebook? A step-by-step checklist",
+        paragraphs: [
+          "Work through these steps in order. Each one rules out a cause before you spend money on new creative.",
+        ],
+        bullets: [
+          "Confirm it is fatigue: frequency rising, click-through rate falling and cost per result climbing on the same ad over the same period, while the offer and landing page have not changed.",
+          "Check the audience size: a small audience fatigues faster, so widen targeting or let Meta's broad targeting find new people before replacing everything.",
+          "Swap the hook first: a new first three seconds or a new headline on the same body is the cheapest fix and often enough.",
+          "Try a new angle: the same offer framed around a different problem, benefit or customer type.",
+          "Try a new format: if the winner was a static image, test a short video or a carousel, and the other way round.",
+          "Launch new ads, do not edit the old one: a significant edit can send the ad back into learning, so add the new version alongside it.",
+          "Pause the fatigued ad only once the replacement has delivered results, so the ad set never goes dark.",
+          "Keep a steady pipeline: plan new hooks and angles every week or two so fatigue never catches you with nothing ready.",
+        ],
+      },
+      {
         heading: "How can AI help with ad creative production?",
         paragraphs: [
           "AI tools can speed up parts of the pipeline: drafting hook variations, generating script outlines from customer language, resizing for placements, creating variations of backgrounds and scenes, and producing short video edits. That makes it practical to test more concepts on the same budget.",
@@ -627,6 +656,11 @@ export const articles: Article[] = [
         answer:
           "Editing a live ad can reset its learning, so it is usually cleaner to launch a new ad with the change. Start with iterations on the winning angle, such as a new hook or format, before moving to a completely new concept.",
       },
+      {
+        question: "How do you fix ad fatigue?",
+        answer:
+          "First confirm it is fatigue: frequency up, click-through rate down and cost per result up on the same ad. Then widen the audience if it is small, test a new hook on the same ad, then a new angle or format. Launch the new versions as new ads rather than editing the old one, and pause the tired ad once a replacement is working.",
+      },
     ],
     relatedServices: ["meta-ads-management", "ad-creative"],
     relatedLocations: [],
@@ -641,7 +675,7 @@ export const articles: Article[] = [
       "How high-ticket funnels move a stranger from an ad to a qualified sales call, the stages that matter most, and the numbers to track at each step.",
     category: "Funnels",
     datePublished: "2026-12-11",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     readingMinutes: 7,
     sections: [
       {
@@ -656,6 +690,20 @@ export const articles: Article[] = [
         paragraphs: [
           "A low-price funnel usually aims to get as many people as possible to check out. More traffic and a smoother checkout generally mean more sales. A high-ticket funnel works the other way around in places: it deliberately adds friction to screen people out, because every call costs a salesperson's time. Ten calls with qualified, prepared prospects are worth more than forty calls with people who cannot afford the offer or never meant to buy.",
           "The buying decision is also bigger. People want to trust you before they spend a significant amount, so the funnel has to do more educating and reassuring, through video, case studies, clear explanations of the process and honest information about who the offer is for.",
+        ],
+      },
+      {
+        heading: "What is a high-ticket offer? Meaning and examples",
+        paragraphs: [
+          "A high-ticket offer is a product or service expensive enough that most buyers want to talk to a person before they commit. There is no fixed price line: what counts as high-ticket depends on the market and the buyer. The practical test is whether the sale usually needs a call, a visit or a proposal.",
+          "Common examples of high-ticket offers include:",
+        ],
+        bullets: [
+          "Home improvement: kitchen and bathroom remodels, roof replacements, HVAC system replacements, solar installs and pools.",
+          "Professional services: consulting, agency retainers, legal and financial advisory work.",
+          "Coaching and education: done-with-you programmes, masterminds and certification courses.",
+          "Health and wellness: elective dental and cosmetic treatments and longer care packages.",
+          "B2B: software with annual contracts, equipment and custom projects.",
         ],
       },
       {
@@ -749,6 +797,11 @@ export const articles: Article[] = [
         question: "Can a high-ticket funnel work without a sales team?",
         answer:
           "The founder can take the calls at first, and many do. As volume grows, the funnel's automation handles qualification, booking and reminders, which makes it easier to hand calls to a dedicated closer later.",
+      },
+      {
+        question: "Should you offer financing on a high-ticket offer?",
+        answer:
+          "Financing can help buyers who want the result but not the lump-sum payment, and it is common in home improvement and education. Explain the terms on the sales call or landing page rather than in the ad, make sure they match what your finance partner actually offers, and check your ad platform's rules for credit-related ads before you mention it.",
       },
     ],
     relatedServices: ["sales-funnels", "meta-ads-management", "ad-creative"],
