@@ -143,6 +143,11 @@ export const services: Service[] = [
         answer:
           "Buying leads from a marketplace usually means paying for homeowner requests that may also go to other contractors. Lead generation builds a pipeline around your own targeting: we define your ideal customer, source prospects that match, verify the contact details and score them so your team knows who to call first.",
       },
+      {
+        question: "What are the best lead generation websites for contractors?",
+        answer:
+          "There is no single best site. Marketplaces such as Angi and Thumbtack are quick to start but leads are often shared with other pros. Google Local Services Ads put you at the top of local searches and charge per lead. Your own ads bring leads only to you. Most contractors do best with a mix, judged by booked jobs per source.",
+      },
     ],
     sections: [
       {
@@ -198,6 +203,23 @@ export const services: Service[] = [
           "Whoever you buy from, ask the same questions: Is each lead sold once or several times? How is contact information checked? What happens to a lead that turns out to be invalid? Can leads go straight into your CRM? And how quickly can your team respond? Even a good lead goes cold if nobody calls back quickly.",
           "We explain how leads are sourced and allocated for your service area on the strategy call, before you commit to anything."
         ]
+      },
+      {
+        heading: "Where should contractors get leads? Lead sites, Local Services Ads and your own campaigns compared",
+        paragraphs: [
+          "Most contractors get leads from a mix of four sources. Each one trades cost, control and speed differently, so the right mix depends on your trade, your service area and how much follow-up your team can handle.",
+        ],
+        bullets: [
+          "Lead marketplaces such as Angi and Thumbtack: quick to start, and you pay for leads or contacts, but the same homeowner often reaches out to several pros, so you compete on speed and price.",
+          "Google Local Services Ads: your business shows at the top of Google for local service searches and you pay per lead rather than per click. Eligibility depends on your trade and location, and Google runs background and licence checks before the ads can show.",
+          "Your own Meta and Google campaigns: you own the ads, the landing page and the lead data, and the leads come to you only. They need good creative, a clear offer and fast follow-up to pay off.",
+          "Referrals and reviews: usually the best leads of all, but slow to grow on their own. Asking every happy customer for a review and a referral feeds every other source.",
+        ],
+        links: [
+          { href: "/services/meta-ads-management/", label: "Meta ads that bring leads to you only" },
+          { href: "/resources/speed-to-lead-contractors/", label: "How fast to follow up with every lead" },
+          { href: "/resources/facebook-ads-for-roofing-companies/", label: "Facebook ads for roofing companies" },
+        ],
       },
       {
         "heading": "What happens after the leads arrive",

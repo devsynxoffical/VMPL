@@ -38,3 +38,4 @@
 | 2026-12-30 (morning) | /resources/what-is-a-high-ticket-sales-funnel/ | High-ticket offer meaning and examples + financing FAQ | see git log |
 | 2026-12-30 | 3 guides | Verified live (mobile, desktop), IndexNow 200; brand search US: #1 for Vaishali Media Productions LLC (OpenSEO SERP) | none |
 | 2026-12-30 (evening) | none | Daily limit used; no Search Console; no edits | none |
+| 2026-12-31 (morning) | /services/lead-generation/ | Section comparing lead sources (marketplaces, Local Services Ads, own campaigns, referrals) + FAQ on best lead generation websites | see git log |

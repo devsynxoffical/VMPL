@@ -21,7 +21,7 @@ const UPDATED = {
 
 /** Service pages changed after UPDATED.services */
 const SERVICE_UPDATED: Record<string, string> = {
-  "lead-generation": "2026-12-24",
+  "lead-generation": "2026-12-31",
   "meta-ads-management": "2026-12-25",
   "sales-funnels": "2026-12-25",
   "ad-creative": "2026-12-25",
