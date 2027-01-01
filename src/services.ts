@@ -505,6 +505,11 @@ export const services: Service[] = [
         answer:
           "They can, when the targeting is local, the creative shows real projects, the enquiry step is simple and leads are followed up fast. When contractor campaigns fail, the cause is often the offer or slow follow-up rather than the platform itself.",
       },
+      {
+        question: "Do you run Meta ads for remodeling and painting contractors?",
+        answer:
+          "Yes. For remodelers we build campaigns around finished projects and longer follow-up, because kitchen and bathroom jobs are planned over weeks or months. For painters we split exterior, interior and commercial work and time exterior campaigns to your local weather. Both use your own job photos and target only your service area.",
+      },
     ],
     sections: [
       {
@@ -553,6 +558,25 @@ export const services: Service[] = [
           { href: "/services/sales-funnels/", label: "Landing pages and CRM follow-up" },
           { href: "/services/ad-creative/", label: "Ad creative for lead ads" },
           { href: "/resources/what-is-a-high-ticket-sales-funnel/", label: "How an application funnel qualifies leads" },
+        ],
+      },
+      {
+        heading: "Meta ads for remodeling and painting contractors",
+        paragraphs: [
+          "Remodeling and painting jobs sell on what the finished room or house looks like, so Meta's visual feeds suit them well. The two trades still need different campaigns.",
+          "Kitchen and bathroom remodels are large, planned projects. Homeowners often save ideas for months before they ask for quotes, so we run ads that show your finished projects, walkthroughs of real jobs and the steps of your process, and we keep retargeting people who watched or visited. The lead form asks about the project type, the timeline and the property, so your estimator knows which calls to take first.",
+          "Painting is faster to decide and more seasonal. Exterior work depends on the weather in your area, while interior and cabinet painting can run all year. Before and after clips, colour reveals and a simple estimate offer tend to suit painting, and separate campaigns for exterior, interior and commercial repaints keep the budget on the work you want most.",
+        ],
+        bullets: [
+          "Target only the zip codes your crews cover, and exclude areas you do not serve.",
+          "Use your own job photos and videos, never stock images of someone else's work.",
+          "Ask for project type and timeline in the form so small jobs do not crowd out large ones.",
+          "Follow up within minutes: remodeling and painting leads usually request several quotes.",
+        ],
+        links: [
+          { href: "/services/ad-creative/", label: "Before and after ad creative" },
+          { href: "/services/lead-generation/", label: "Lead generation for contractors" },
+          { href: "/resources/speed-to-lead-contractors/", label: "Speed to lead for contractors" },
         ],
       },
       {

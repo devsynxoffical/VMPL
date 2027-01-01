@@ -409,8 +409,8 @@ export const articles: Article[] = [
       "A plain-English comparison of TCPA, CAN-SPAM, CASL, PECR, GDPR, the Spam Act and the UAE PDPL, with what each means for your funnel forms and follow-up.",
     category: "Compliance",
     datePublished: "2026-12-11",
-    dateModified: "2026-12-25",
-    readingMinutes: 8,
+    dateModified: "2027-01-01",
+    readingMinutes: 9,
     sections: [
       {
         heading: "Do you need consent to send marketing emails and texts?",
@@ -483,6 +483,19 @@ export const articles: Article[] = [
         ],
       },
       {
+        heading: "What is A2P 10DLC registration and do you need it to text leads?",
+        paragraphs: [
+          "A2P 10DLC stands for application-to-person messaging over a 10-digit long code, which is an ordinary US phone number used by a business to send texts through software. US carriers require businesses that text this way to register their brand and each messaging campaign through The Campaign Registry, usually via their texting provider. Major carriers now block texts from unregistered 10DLC numbers.",
+          "Registration is separate from consent. The carriers check that you describe your messages honestly, show how people opt in and include opt-out instructions, but registration does not replace the TCPA consent rules above. You need both: a registered number and a clear opt-in for every person you text.",
+        ],
+        bullets: [
+          "Register before you launch a campaign that sends texts, as approval can take time.",
+          "Describe the real use case, such as appointment reminders or replies to enquiries, and give sample messages.",
+          "Make sure the opt-in wording on your form matches what you tell the registry.",
+          "Include your business name and opt-out instructions, such as \"Reply STOP to opt out\", in your messages.",
+        ],
+      },
+      {
         heading: "What does this mean for your funnel and opt-in forms?",
         paragraphs: [
           "If you market across several of these countries, the simplest approach is to build to the strictest standard you face and relax only where you are sure it is allowed. For most funnels, that means:",
@@ -508,6 +521,11 @@ export const articles: Article[] = [
         question: "How quickly do you have to stop texting someone who opts out?",
         answer:
           "Under the FCC's TCPA rules, a request to stop must be honoured within 10 business days, and it can come by any reasonable means, not only a STOP reply. In practice, stop marketing texts straight away: most platforms do this automatically for STOP, and a one-off confirmation text is generally allowed.",
+      },
+      {
+        question: "Do I need A2P 10DLC registration to text customers in the US?",
+        answer:
+          "If you send business texts from a standard 10-digit US number through a texting platform or CRM, yes. Your provider registers your brand and campaign with The Campaign Registry, and major carriers block unregistered traffic. Registration does not replace consent: you still need a valid opt-in from each person you text.",
       },
       {
         question: "Can I text a lead who filled in my form in the US?",
