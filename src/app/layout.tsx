@@ -68,6 +68,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
               gtag('config', '${GA_MEASUREMENT_ID}');
+              document.addEventListener('click', function (e) {
+                var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+                if (!a) return;
+                var h = a.getAttribute('href') || '';
+                var ev = /^https?:\\/\\/(wa\\.me|api\\.whatsapp\\.com)\\//i.test(h) ? 'whatsapp_click'
+                  : /^mailto:/i.test(h) ? 'email_click'
+                  : /^tel:/i.test(h) ? 'phone_click' : null;
+                if (ev) gtag('event', ev, { page_path: location.pathname, link_url: h.split('?')[0] });
+              }, true);
             `,
           }}
         />

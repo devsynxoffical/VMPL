@@ -4,10 +4,6 @@ import { site, whatsappLink } from "@/content";
 
 type Method = "whatsapp" | "call" | "email";
 
-function track(method: Method) {
-  window.gtag?.("event", "contact_click", { method, page_path: window.location.pathname });
-}
-
 const base =
   "focus-ring flex h-12 w-12 sm:h-14 sm:w-14 items-center justify-center rounded-full text-white shadow-[0_10px_28px_rgba(0,0,0,0.22)] transition-transform duration-200 hover:scale-110";
 
@@ -65,7 +61,6 @@ export function FloatingContact() {
           href={i.href}
           aria-label={i.label}
           title={i.label}
-          onClick={() => track(i.method)}
           className={`${base} ${i.className}`}
           {...(i.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
         >

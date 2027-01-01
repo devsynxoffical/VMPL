@@ -333,7 +333,6 @@ export function StatementSection() {
                 href={whatsappLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => window.gtag?.("event", "contact_click", { method: "whatsapp", page_path: window.location.pathname })}
                 className="focus-ring flex items-center justify-between rounded-2xl border border-[#25D366]/30 bg-[#f3fcf6] px-5 py-4 text-left transition-colors hover:border-[#25D366]/60 hover:bg-white"
               >
                 <span className="min-w-0">

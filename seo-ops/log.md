@@ -42,3 +42,4 @@
 | 2026-12-31 (evening) | /services/lead-generation/, / | Verified live (mobile, desktop, 35 links), IndexNow 200; no edits | none |
 | 2027-01-01 (morning) | /services/meta-ads-management/ | Section "Meta ads for remodeling and painting contractors" + FAQ | see git log |
 | 2027-01-01 (morning) | /resources/sms-email-marketing-consent-by-country/ | Section on A2P 10DLC registration + FAQ | see git log |
+| 2027-01-01 | site-wide tracking | GA4: one delegated click listener sends whatsapp_click, email_click, phone_click (page_path, link_url); removed contact_click from FloatingContact and StatementSection. Local test: 12 clicks on / and /contact/, 1 event each. Found: ContactModal catch shows success when sending fails (reported, not changed) | see git log |
