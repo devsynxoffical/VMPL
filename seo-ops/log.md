@@ -46,3 +46,4 @@
 | 2027-01-01 (evening) | Meta ads, SMS guide, /, /contact/, GA4 events | Verified live, IndexNow 200, live event test 1 per click; no edits | none |
 | 2027-01-02 (morning) | /services/sales-funnels/ | Step-by-step service business funnel section + FAQ | see git log |
 | 2027-01-02 (morning) | /services/ad-creative/ | UGC ads for service businesses section + FAQ | see git log |
+| 2027-01-02 | /llms.txt, /services/, /locations/united-states/, /locations/australia/ | Day 0 audit (prompt v2): llms.txt guide list; 3 titles trimmed to 60 chars or less | see git log |

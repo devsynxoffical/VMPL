@@ -86,7 +86,7 @@ export const countries: Country[] = [
     name: "United States",
     lang: "en",
     primary: true,
-    metaTitle: "Meta Ads & Lead Generation Agency in the USA | Vaishali Media",
+    metaTitle: "Meta Ads & Lead Gen Agency in the USA | Vaishali Media",
     metaDescription:
       "Lead generation, sales funnels, Facebook and Instagram ads and ad creative for US businesses, built around TCPA, CAN-SPAM and state privacy laws.",
     eyebrow: "United States",
@@ -250,7 +250,7 @@ export const countries: Country[] = [
     code: "AU",
     name: "Australia",
     lang: "en",
-    metaTitle: "Meta Ads Agency in Australia: Leads & Funnels | Vaishali Media",
+    metaTitle: "Meta Ads Agency Australia: Leads & Funnels | Vaishali Media",
     metaDescription:
       "Facebook and Instagram ads, sales funnels and ad creative for Australian businesses, built around the Spam Act, Privacy Act and Australian Consumer Law.",
     eyebrow: "Australia",
