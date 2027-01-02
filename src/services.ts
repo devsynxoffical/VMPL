@@ -347,6 +347,11 @@ export const services: Service[] = [
         answer:
           "A sales funnel is the series of steps a prospect goes through from first seeing your offer to buying: the ad or post, the landing page, the form or booking, the sales conversation and the follow-up. Building it on purpose lets you measure where people drop out and fix that step.",
       },
+      {
+        question: "How do you build a sales funnel from scratch?",
+        answer:
+          "Start with one offer for one type of customer and one next step, such as a quote request or a booked call. Build a single page with proof and a short form, connect it to a CRM, add instant text or email follow-up, then send traffic and improve one step at a time using the numbers from each stage.",
+      },
     ],
     sections: [
       {
@@ -377,6 +382,27 @@ export const services: Service[] = [
             "label": "Lead generation for contractors"
           }
         ]
+      },
+      {
+        heading: "How to build a sales funnel for a service business, step by step",
+        paragraphs: [
+          "A service business sells time and expertise, so the funnel has one job: turn interest into a booked conversation, then make sure that conversation happens. This is the order we build it in, and the order we suggest if you build one yourself.",
+        ],
+        bullets: [
+          "Pick one offer and one buyer: a specific service for a specific customer, such as kitchen remodels for homeowners in your area, not everything you do.",
+          "Choose the next step: a quote request, a phone call or a booked consultation. One clear step converts better than several.",
+          "Build one page for that step: the problem you solve, proof from real jobs or clients, what happens after they enquire, and a short form or booking calendar.",
+          "Ask only what you need to qualify: service, location, timeline and the best way to reach them.",
+          "Connect the form to a CRM so every lead is saved, assigned and tracked from new to won or lost.",
+          "Set up instant follow-up: a text or email within a minute, a reminder before any booked call and a sequence for people who do not reply.",
+          "Send traffic: ads, your Google Business Profile, email to past customers or referrals.",
+          "Measure and fix one step at a time: visits to enquiries, enquiries to conversations, conversations to sales.",
+        ],
+        links: [
+          { href: "/services/lead-generation/", label: "Lead generation for contractors" },
+          { href: "/resources/speed-to-lead-contractors/", label: "Fast follow-up for every lead" },
+          { href: "/resources/what-is-a-high-ticket-sales-funnel/", label: "High-ticket sales funnels" },
+        ],
       },
       {
         heading: "Lead generation funnel or booked call funnel: which does your business need?",
@@ -695,6 +721,11 @@ export const services: Service[] = [
         answer:
           "Plan for vertical 9:16 for Reels and Stories and 4:5 or 1:1 for feed placements, at 1080 pixels wide. We deliver each ad in the formats your placements need so nothing is cropped awkwardly.",
       },
+      {
+        question: "What are UGC ads?",
+        answer:
+          "UGC ads are ads made to look like user-generated content: short, phone-filmed videos of a customer or team member talking naturally about a product or service. They often feel more trustworthy than polished ads. If you use real customers, get their written permission, and never present paid actors as genuine customers.",
+      },
     ],
     sections: [
       {
@@ -735,6 +766,24 @@ export const services: Service[] = [
           { href: "/resources/facebook-ads-for-roofing-companies/", label: "Roofing ad examples" },
           { href: "/resources/facebook-ads-for-hvac-companies/", label: "HVAC ad examples" },
           { href: "/services/sales-funnels/", label: "Landing pages that match the ad" },
+        ],
+      },
+      {
+        heading: "UGC ads for service businesses: what they are and what works",
+        paragraphs: [
+          "UGC ads, short for user-generated content, are ads that look and sound like a real customer or team member filmed them on a phone. They tend to blend into the Facebook and Instagram feed better than polished brand ads, which is why many advertisers test them alongside studio creative.",
+          "For a service business, the most believable UGC usually comes from your own people and customers, with their permission:",
+        ],
+        bullets: [
+          "A customer explaining the problem they had and how it was solved, in their own words.",
+          "A technician or owner walking through a real job on site.",
+          "A short reaction from a customer on the day the work is finished.",
+          "A team member answering one common question in under 30 seconds.",
+        ],
+        links: [
+          { href: "/services/meta-ads-management/", label: "Running UGC ads on Meta" },
+          { href: "/resources/meta-ads-creative-fatigue/", label: "Keeping creative fresh" },
+          { href: "/resources/facebook-ads-for-hvac-companies/", label: "HVAC ad examples" },
         ],
       },
       {

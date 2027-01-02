@@ -44,3 +44,5 @@
 | 2027-01-01 (morning) | /resources/sms-email-marketing-consent-by-country/ | Section on A2P 10DLC registration + FAQ | see git log |
 | 2027-01-01 | site-wide tracking | GA4: one delegated click listener sends whatsapp_click, email_click, phone_click (page_path, link_url); removed contact_click from FloatingContact and StatementSection. Local test: 12 clicks on / and /contact/, 1 event each. Found: ContactModal catch shows success when sending fails (reported, not changed) | see git log |
 | 2027-01-01 (evening) | Meta ads, SMS guide, /, /contact/, GA4 events | Verified live, IndexNow 200, live event test 1 per click; no edits | none |
+| 2027-01-02 (morning) | /services/sales-funnels/ | Step-by-step service business funnel section + FAQ | see git log |
+| 2027-01-02 (morning) | /services/ad-creative/ | UGC ads for service businesses section + FAQ | see git log |
